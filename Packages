@@ -883,7 +883,6 @@ Description: QQ 增强：防撤回、语音保存、点歌、文字转语音、�
 Name: QQ彩虹糖
 Author: Hao
 Icon: https://hao934934.github.io/icons/qqrainbowcandy.png
-SileoDepiction: https://hao934934.github.io/depictions/local.qqallinone.control_9.3.78-1.62.json
 
 Package: local.qqallinone.control
 Architecture: iphoneos-arm64
@@ -905,6 +904,8 @@ Description: QQ 增强：防撤回、语音保存、点歌、文字转语音、�
  1.63：修复一些已知 bug（展开设置分组时列表跳动、头像框偶发叠出两个素材）。
 Name: QQ彩虹糖
 Author: Hao
+Icon: https://hao934934.github.io/icons/qqrainbowcandy.png
+SileoDepiction: https://hao934934.github.io/depictions/local.qqallinone.control_9.3.78-1.63.json
 
 Package: com.abyss.repomgr
 Architecture: iphoneos-arm64e
@@ -971,5 +972,3 @@ Description: 一键建源 3.00 横幅修复备份版
  包含版本折叠、更新日志、上传选择分类和横幅上传修复。
  安装路径：/var/jb/Applications/一键建源.app
 Name: 一键建源
-
-
