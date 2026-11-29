@@ -889,11 +889,11 @@ Architecture: iphoneos-arm64
 Version: 9.3.78-1.63
 Maintainer: Hao
 Filename: debs/local.qqallinone.control_9.3.78-1.63_iphoneos-arm64.deb
-Size: 1615794
-MD5sum: 09ef476ec3de43144751066062819de2
-SHA1: 69c0f137debeefc5d38506603a2166b5a192cb0c
-SHA256: 82192776d1044b3114b1f6fbed75a51958285481daf5609efff42239cb129318
-SHA512: de893cb7d1fc40347a491e0d4f983ce77c51532c09b8c3816665f6f8a4d4cca8f6e396ccef7d5ae30508e7ad9ef1465334741354b3c8b8370d5dbecab7e5a352
+Size: 1617112
+MD5sum: fcf61dd1b96ffc6b17993530a8aaf15d
+SHA1: b0eded71e12500777b84f4751e8a2ed5df8a2bc7
+SHA256: 6fb1bb5a0dd1ff7d4fbf129320a294c7509835c4f71e3deab8f7d719d33f1769
+SHA512: 56dcef7abd4bec1da8d45ad9ce1a23eb34871de751c9f4ff7778e0c5c5674794fc1f64c2b6970bff6b054eb5c2a4ee8330108e8dd38115555572fc8fd3ff3f59
 Section: 备份
 Description: QQ 增强：防撤回、语音保存、点歌、文字转语音、机型模拟、空间去广告
  面向 QQ 9.3.78 的增强插件。防撤回覆盖群主与管理员撤回他人消息；群聊语音可保存；
@@ -901,7 +901,7 @@ Description: QQ 增强：防撤回、语音保存、点歌、文字转语音、�
  55 款 iPhone / iPad / iPod 机型模拟；QQ 空间去广告；素材与语音包独立存放，
  QQ 升级不丢。
  .
- 1.63：修复一些已知 bug（展开设置分组时列表跳动、头像框偶发叠出两个素材）。
+ 1.63：修复一些已知 bug（展开设置分组时列表跳动、头像框偶发叠出两个素材、同一屏头像框串素材）。
 Name: QQ彩虹糖
 Author: Hao
 Icon: https://hao934934.github.io/icons/qqrainbowcandy.png
@@ -972,3 +972,4 @@ Description: 一键建源 3.00 横幅修复备份版
  包含版本折叠、更新日志、上传选择分类和横幅上传修复。
  安装路径：/var/jb/Applications/一键建源.app
 Name: 一键建源
+
