@@ -907,6 +907,31 @@ Author: Hao
 Icon: https://hao934934.github.io/icons/qqrainbowcandy.png
 SileoDepiction: https://hao934934.github.io/depictions/local.qqallinone.control_9.3.78-1.63.json
 
+Package: com.huami.dyyy
+Architecture: iphoneos-arm64
+Version: 5.2.0
+Priority: optional
+Maintainer: Hao
+Installed-Size: 3924
+Depends: firmware (>= 14.0), mobilesubstrate
+Filename: debs/com.huami.dyyy_5.2.0_iphoneos-arm64.deb
+Size: 912582
+MD5sum: bae5e98a03896ed9f022b29cd7c631cd
+SHA1: 3db090f31cbda920c47ad45e8a816a1b632a7443
+SHA256: 585b7b99532602ccea90db80a0a2b6a0e069594c7e74933642d1daf37812c831
+SHA512: 15bd8a3efbd0a64b1f1b5a60b574926d769c7353ddb4e826b893be645624975c86b9964d01d52609ecedf98a0147961081f66dffeb3c82b4032746e9f78568bb
+Homepage: https://github.com/huami1314/DYYY
+Section: 自用
+Description: 抖音 41.2.0 的 UI 增强：沉浸式浏览、毛玻璃评论区、长按菜单、倍速控制、语音包与文字转语音。
+ .
+ 支持方案：rootless / roothide，系统要求 iOS 14.0+。进设置的方法是在抖音里双指长按，或从抖音「设置」页的 DYYY 入口进入。
+ .
+ 仅供学习交流，禁止用于任何商业用途，请在下载后 24 小时内自行删除。
+Name: DYYY
+Author: Hao
+Icon: https://hao934934.github.io/icons/dyyy.png
+SileoDepiction: https://hao934934.github.io/depictions/com.huami.dyyy_5.2.0.json
+
 Package: com.abyss.repomgr
 Architecture: iphoneos-arm64e
 Version: 1.4.4

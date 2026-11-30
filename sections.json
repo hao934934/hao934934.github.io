@@ -4,13 +4,16 @@
       "name": "备份",
       "orig": "Tweaks",
       "pkgs": [
-        "local.qqallinone.control"
+        "local.qqallinone.control",
+        "-com.huami.dyyy"
       ]
     },
     {
       "name": "自用",
       "orig": "自制",
-      "pkgs": []
+      "pkgs": [
+        "com.huami.dyyy"
+      ]
     }
   ],
   "other": "其它"
