@@ -886,6 +886,28 @@ Icon: https://hao934934.github.io/icons/qqrainbowcandy.png
 
 Package: local.qqallinone.control
 Architecture: iphoneos-arm64
+Version: 9.3.78-1.63
+Maintainer: Hao
+Filename: debs/local.qqallinone.control_9.3.78-1.63_iphoneos-arm64.deb
+Size: 1617230
+MD5sum: a70243f38f58be12381557e42c8c6cb0
+SHA1: e9c4e4f7ade08da48edab4f16dcf286ba00c7e5c
+SHA256: a97c359382c5bfa2651157745ffe1a09383252396fef220deffce9cabf4620cb
+SHA512: 58ff5c7b1ae2c313fbfe0ba1d59d93f568e6d3d801e85ee035090ebc651a48e040bbd1accbf87e52642ce80c80f0f4e04f04ed9dc0d6878a7de1ac2418b8cb54
+Section: 备份
+Description: QQ 增强：防撤回、语音保存、点歌、文字转语音、机型模拟、空间去广告
+ 面向 QQ 9.3.78 的增强插件。防撤回覆盖群主与管理员撤回他人消息；群聊语音可保存；
+ 表情包模板从软件源一键导入，选中即用本人头像合成动图；支持点歌、文字转语音、
+ 59 款 iPhone / iPad / iPod 机型模拟；QQ 空间去广告；素材与语音包独立存放，
+ QQ 升级不丢。
+ .
+ 1.63：修复一些已知 bug（展开设置分组时列表跳动、头像框偶发叠出两个素材、同一屏头像框串素材）。
+Name: QQ彩虹糖
+Author: Hao
+Icon: https://hao934934.github.io/icons/qqrainbowcandy.png
+
+Package: local.qqallinone.control
+Architecture: iphoneos-arm64
 Version: 9.3.78-1.64
 Maintainer: Hao
 Filename: debs/local.qqallinone.control_9.3.78-1.64_iphoneos-arm64.deb
@@ -907,29 +929,6 @@ Name: QQ彩虹糖
 Author: Hao
 Icon: https://hao934934.github.io/icons/qqrainbowcandy.png
 SileoDepiction: https://hao934934.github.io/depictions/local.qqallinone.control_9.3.78-1.64.json
-
-Package: local.qqallinone.control
-Architecture: iphoneos-arm64
-Version: 9.3.78-1.63
-Maintainer: Hao
-Filename: debs/local.qqallinone.control_9.3.78-1.63_iphoneos-arm64.deb
-Size: 1617230
-MD5sum: a70243f38f58be12381557e42c8c6cb0
-SHA1: e9c4e4f7ade08da48edab4f16dcf286ba00c7e5c
-SHA256: a97c359382c5bfa2651157745ffe1a09383252396fef220deffce9cabf4620cb
-SHA512: 58ff5c7b1ae2c313fbfe0ba1d59d93f568e6d3d801e85ee035090ebc651a48e040bbd1accbf87e52642ce80c80f0f4e04f04ed9dc0d6878a7de1ac2418b8cb54
-Section: 备份
-Description: QQ 增强：防撤回、语音保存、点歌、文字转语音、机型模拟、空间去广告
- 面向 QQ 9.3.78 的增强插件。防撤回覆盖群主与管理员撤回他人消息；群聊语音可保存；
- 表情包模板从软件源一键导入，选中即用本人头像合成动图；支持点歌、文字转语音、
- 59 款 iPhone / iPad / iPod 机型模拟；QQ 空间去广告；素材与语音包独立存放，
- QQ 升级不丢。
- .
- 1.63：修复一些已知 bug（展开设置分组时列表跳动、头像框偶发叠出两个素材、同一屏头像框串素材）。
-Name: QQ彩虹糖
-Author: Hao
-Icon: https://hao934934.github.io/icons/qqrainbowcandy.png
-SileoDepiction: https://hao934934.github.io/depictions/local.qqallinone.control_9.3.78-1.63.json
 
 Package: com.huami.dyyy
 Architecture: iphoneos-arm64
