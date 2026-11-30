@@ -932,17 +932,17 @@ SileoDepiction: https://hao934934.github.io/depictions/local.qqallinone.control_
 
 Package: com.huami.dyyy
 Architecture: iphoneos-arm64
-Version: 5.2.1
+Version: 5.2.2
 Priority: optional
 Maintainer: Hao
 Installed-Size: 3924
 Depends: firmware (>= 14.0), mobilesubstrate
-Filename: debs/com.huami.dyyy_5.2.1_iphoneos-arm64.deb
-Size: 911652
-MD5sum: c2af1b87f3d3b99a8b3cf8fa755ce5ac
-SHA1: 0b4a4e921db55f805c161a9f90a16fc35b09ea2e
-SHA256: c8d4c0abd004c279348694a7781c7897dd288de8fd7429abc07bdb1e38b8a12a
-SHA512: 08836119bcaa1a3bd6349bf13c5c07caacffb8b828b8cf2796062df5c0fc026c3c26e11954ebd29cd1d947957d23f3191f30125aeacb56eb8bc116c0d248e311
+Filename: debs/com.huami.dyyy_5.2.2_iphoneos-arm64.deb
+Size: 910502
+MD5sum: c41d2ac7356c3e58fd770b46dc90da93
+SHA1: 4126248d897d65d86c39564b48f5821aae6b788c
+SHA256: 2311bf3d0a3675138a2ae007a374881b16d2507553f38016f35aac763794622a
+SHA512: 727303edf0642a54e840f79ef856707f8437ddecfa806247235bd7e320648811b7acefa65d306797911564ec79c9d0f9a7f688a94173de5d2b21eefda265802d
 Homepage: https://github.com/huami1314/DYYY
 Section: 自用
 Description: 抖音 41.2.0 的 UI 增强：沉浸式浏览、毛玻璃评论区、长按菜单、倍速控制、语音包与文字转语音。
@@ -953,7 +953,7 @@ Description: 抖音 41.2.0 的 UI 增强：沉浸式浏览、毛玻璃评论区�
 Name: DYYY
 Author: Hao
 Icon: https://hao934934.github.io/icons/dyyy.png
-SileoDepiction: https://hao934934.github.io/depictions/com.huami.dyyy_5.2.1.json
+SileoDepiction: https://hao934934.github.io/depictions/com.huami.dyyy_5.2.2.json
 
 Package: com.abyss.repomgr
 Architecture: iphoneos-arm64e
