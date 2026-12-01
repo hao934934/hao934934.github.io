@@ -13,10 +13,10 @@
   "pkg:com.huami.dyyy": {
     "name": "DYYY",
     "desc": "抖音 41.2.0 的 UI 增强：沉浸式浏览、毛玻璃评论区、长按菜单、倍速控制、语音包与文字转语音。\n .\n 支持方案：rootless / roothide，系统要求 iOS 14.0+。进设置的方法是在抖音里双指长按，或从抖音「设置」页的 DYYY 入口进入。\n .\n 仅供学习交流，禁止用于任何商业用途，请在下载后 24 小时内自行删除。",
-    "descVersion": "5.2.2",
+    "descVersion": "5.2.0",
     "icon": "https://hao934934.github.io/icons/dyyy.png",
     "keyType": "package",
-    "changes": "### 5.2.2\n\n- 修掉真正的闪退点：私信入口按钮 `HAO` 每 0.35 秒重新定位，会把按钮挂到「输入栏容器」上，而它在 40.x / 41.x 上是 `UIVisualEffectView`（毛玻璃）。这个类只允许往 `contentView` 加子视图，直接 `addSubview` 会抛 `NSInvalidArgumentException`，没人接就 `abort()`。\n- 新增 `DYYYUtils +addSubview:toView:`：自动换到 `contentView` 并 `@try/@catch` 兜底，失败只记日志。入口按钮、防弹幕白底、后续所有往抖音视图塞控件的地方都改走它。\n- 5.2.1 改的保存面板那一处保留（同类隐患），但这次的崩溃点不在这里。\n\n### 5.2.1\n\n- 保存面板不再插 `UIVisualEffectView` 当背景，改成半透明底色；毛玻璃注入加了类型检查与异常兜底。",
-    "changesVersion": "5.2.2"
+    "changes": "### 5.2.0\n\n- **面板里打字被换成系统键盘**：面板里那个 Token 输入框是安全输入，iOS 会把「安全输入框 + 旁边的普通文本框」识别成一组登录表单，连带正文框也按密码框处理，第三方键盘被系统直接禁用。Token 框改为明文输入，两个输入框都关闭自动填充语义。\n- **Fine 音源报「此服务器的证书无效」**：iOS 16 的信任库没有 Sectigo R36 / R46，补根证书、补中间证书、会话级 + 任务级回调都过不去。改为系统拒连时切到自带的裸 TLS 直连，只承载待合成文本与合成音频，不碰任何登录态。\n- **私信入口按钮导致闪退**：它每 0.35 秒重新定位，会挂到 `UIVisualEffectView` 上，这个类只允许往 `contentView` 加子视图，直接 `addSubview` 会抛异常并 `abort()`。改为自动换 `contentView` 并加异常兜底。\n- 面板标题栏常驻版本号，出问题时看截图就能确认跑的是哪个包。",
+    "changesVersion": "5.2.0"
   }
 }
