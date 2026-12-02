@@ -928,89 +928,21 @@ Description: QQ 增强：防撤回、语音保存、点歌、文字转语音、�
 Name: QQ彩虹糖
 Author: Hao
 Icon: https://hao934934.github.io/icons/qqrainbowcandy.png
-
-Package: local.qqallinone.control
-Architecture: iphoneos-arm64
-Version: 9.3.78-1.65
-Maintainer: Hao
-Filename: debs/local.qqallinone.control_9.3.78-1.65_iphoneos-arm64.deb
-Size: 1625526
-MD5sum: f106ca514cbdb097f351e1bc7e66f87f
-SHA1: d0943000a10d1dc556181596ecc0dafd387edd8c
-SHA256: f1e09977bd78fb90c7d55522476b9e23fc0d1eb3d38298a5c9f7534958634c52
-SHA512: 20f3aacb6d9ae7cf3b7f664e62a6aa0d27fc488a86b584b5b3340beb9b127b516183704583eae6a72a164e95ebc0f3823532f53896be1a583ce696863c83a3f4
-Section: 备份
-Description: QQ 增强：防撤回、语音保存、点歌、文字转语音、机型模拟、空间去广告
- 面向 QQ 9.3.78 的增强插件。防撤回覆盖群主与管理员撤回他人消息；群聊语音可保存；
- 表情包模板从软件源一键导入，选中即用本人头像合成动图；支持点歌、文字转语音、
- 59 款 iPhone / iPad / iPod 机型模拟；在线音源可按官方分类筛选；QQ 空间去广告；
- 素材与语音包独立存放，QQ 升级不丢。
- .
- 1.65：修复模拟机型。
-Name: QQ彩虹糖
-Author: Hao
-Icon: https://hao934934.github.io/icons/qqrainbowcandy.png
-
-Package: local.qqallinone.control
-Architecture: iphoneos-arm64
-Version: 9.3.78-1.66
-Maintainer: Hao
-Filename: debs/local.qqallinone.control_9.3.78-1.66_iphoneos-arm64.deb
-Size: 1625770
-MD5sum: 3217fff887f102998529e2d4407e9f54
-SHA1: 4c27bdeb7090c9d997745a3811a35aca66286eb6
-SHA256: eac0a09162b9d83ca85142109a6bd338849b6aa8dfe69203c4c885943a30c841
-SHA512: 76d24f1d808b31c37665ea7842d8d752e2c6824faaa070711fdf9fc15ab03803a97f94be43a9249abf0e06ace8d64799c68e24db1932bb14a7b3ce241814cdbd
-Section: 备份
-Description: QQ 增强：防撤回、语音保存、点歌、文字转语音、机型模拟、空间去广告
- 面向 QQ 9.3.78 的增强插件。防撤回覆盖群主与管理员撤回他人消息；群聊语音可保存；
- 表情包模板从软件源一键导入，选中即用本人头像合成动图；支持点歌、文字转语音、
- 59 款 iPhone / iPad / iPod 机型模拟；在线音源可按官方分类筛选；QQ 空间去广告；
- 素材与语音包独立存放，QQ 升级不丢。
- .
- 1.66：修复越狱环境启动闪退（机型接管改为注入框架优先，重绑不再触碰系统库）。
-Name: QQ彩虹糖
-Author: Hao
-Icon: https://hao934934.github.io/icons/qqrainbowcandy.png
-
-Package: local.qqallinone.control
-Architecture: iphoneos-arm64
-Version: 9.3.78-1.67
-Maintainer: Hao
-Filename: debs/local.qqallinone.control_9.3.78-1.67_iphoneos-arm64.deb
-Size: 1766106
-MD5sum: d1296bb2222ff97ed36dd0b46d8e35ed
-SHA1: 255c9c593ba6424614d416542e20da2067681506
-SHA256: c11e3be8a51d50b16891fa76eb667f28d2315892acb007881d1efda3618ef0d4
-SHA512: 09ec8e8ff000860cd6a7705c8037f79dc405191627fe116df4679c3903f0cd1ca9ce0182207bba93fbf5c1c40cd87ea7f3eb2dfbd45f3a738a54abc15c9c2e27
-Section: 备份
-Description: QQ 增强：防撤回、语音保存、点歌、文字转语音、机型模拟、空间去广告
- 面向 QQ 9.3.78 的增强插件。防撤回覆盖群主与管理员撤回他人消息；群聊语音可保存；
- 表情包模板从软件源一键导入，选中即用本人头像合成动图；支持点歌、文字转语音、
- 59 款 iPhone / iPad / iPod 机型模拟；在线音源可按官方分类筛选；QQ 空间去广告；
- 素材与语音包独立存放，QQ 升级不丢。
- .
- 1.67：表情包面板底部可切双人模板头像顺序（对方在前 / 我在前）；
- 修「生成并发送」没反馈与失败弹键盘；特效「扫描」换成「颠倒」；
- 指令清单预览图默认用 1057384407 的头像。
-Name: QQ彩虹糖
-Author: Hao
-Icon: https://hao934934.github.io/icons/qqrainbowcandy.png
-SileoDepiction: https://hao934934.github.io/depictions/local.qqallinone.control_9.3.78-1.67.json
+SileoDepiction: https://hao934934.github.io/depictions/local.qqallinone.control_9.3.78-1.64.json
 
 Package: com.huami.dyyy
 Architecture: iphoneos-arm64
-Version: 5.2.0
+Version: 5.3.0
 Priority: optional
 Maintainer: Hao
 Installed-Size: 4024
 Depends: firmware (>= 14.0), mobilesubstrate
-Filename: debs/com.huami.dyyy_5.2.0_iphoneos-arm64.deb
-Size: 915268
-MD5sum: 0742b137aa91fc4e6268aaf72a5bad1a
-SHA1: 4ad6bb9e09c0d8b05e5418bdb8a1b17757af6b1f
-SHA256: 8fabc9279a7a0a354799529a56472fa80b5b95ec0145aa8fbaca27193b976444
-SHA512: 5b2db292942485b61f474b91ed895198f96a45f9a9543c637ed08476a71de7df7e1e83d312039c6794d5cdfa5a282b662206fa86bfce0a9b1a032d4ed8459bfe
+Filename: debs/com.huami.dyyy_5.3.0_iphoneos-arm64.deb
+Size: 918328
+MD5sum: 89240115096e2dac4dca03d95927d9d8
+SHA1: dd1386bf21b15a49e55888b96e23a7ed73dbf4f3
+SHA256: 5783fe97eea0c932f036b7d616e1521654c7ea364f090ef1a358cd258f389d2e
+SHA512: 1c94adf5d9328b783fd765a8ee91bf6e97ea5fa0ddfe5bd50cd18c08c8406794e38aaf3dd2de4f3aa083e4fbc43ba3bb64bdd07aaeeb94408465c40a56d759f8
 Homepage: https://github.com/huami1314/DYYY
 Section: 自用
 Description: 抖音 41.2.0 的 UI 增强：沉浸式浏览、毛玻璃评论区、长按菜单、倍速控制、语音包与文字转语音。
@@ -1021,7 +953,7 @@ Description: 抖音 41.2.0 的 UI 增强：沉浸式浏览、毛玻璃评论区�
 Name: DYYY
 Author: Hao
 Icon: https://hao934934.github.io/icons/dyyy.png
-SileoDepiction: https://hao934934.github.io/depictions/com.huami.dyyy_5.2.0.json
+SileoDepiction: https://hao934934.github.io/depictions/com.huami.dyyy_5.3.0.json
 
 Package: com.abyss.repomgr
 Architecture: iphoneos-arm64e
