@@ -1107,3 +1107,22 @@ Description: 一键建源 3.00 横幅修复备份版
  包含版本折叠、更新日志、上传选择分类和横幅上传修复。
  安装路径：/var/jb/Applications/一键建源.app
 Name: 一键建源
+
+Package: com.minis.yiweiyuan
+Architecture: iphoneos-arm64
+Version: 3.00-5
+Priority: optional
+Maintainer: Local Backup
+Installed-Size: 613
+Depends: firmware (>= 14.0)
+Filename: debs/com.minis.yiweiyuan_3.00-5_iphoneos-arm64.deb
+Size: 269182
+MD5sum: 6df393753d3c6292d69c5fd39c3c754c
+SHA1: af50eeceed52aa850d777e6197117d9a5d49a9d4
+SHA256: a9e031699be624568910903fbdc7a94a2de253428b66bcf3c6f9661cdc960ddf
+SHA512: ec887da8939dd8e1323af5f254bf5f196d556a4204fb70cf21c6847dde0ca368fe84649b658a61be3523066671e0a02836c7be42a7843ed6c2707c2c7459efdb
+Section: 其它
+Description: 一键建源 3.00 配置持久化修复版
+ 用户名和 PAT 保存到应用数据，保留版本折叠、更新日志、分类和横幅修复。
+ 安装路径：/var/jb/Applications/一键建源.app
+Name: 一键建源
