@@ -996,7 +996,31 @@ Description: QQ 增强：防撤回、语音保存、点歌、文字转语音、�
 Name: QQ彩虹糖
 Author: Hao
 Icon: https://hao934934.github.io/icons/qqrainbowcandy.png
-SileoDepiction: https://hao934934.github.io/depictions/local.qqallinone.control_9.3.78-1.67.json
+
+Package: local.qqallinone.control
+Architecture: iphoneos-arm64
+Version: 9.3.78-1.68
+Maintainer: Hao
+Filename: debs/local.qqallinone.control_9.3.78-1.68_iphoneos-arm64.deb
+Size: 1767452
+MD5sum: 96c7b996e0824c6193517ca7ec8361c5
+SHA1: d8dc992b14d515d8bfdb4768031f32fdebdaf2e1
+SHA256: 11bcb8f431b849b389e8b1743df945841adbf701cf1b155991ea21e6181cd38f
+SHA512: 07374cb6525e52242a166b96bbeb01ae8223812f5b94426f2803f327e2db81e9ce7f55efd89e7551b15c54b5b5a352d9054e17deaea7cc32c8ebcbd57348f3cc
+Section: 备份
+Description: QQ 增强：防撤回、语音保存、点歌、文字转语音、机型模拟、空间去广告
+ 面向 QQ 9.3.78 的增强插件。防撤回覆盖群主与管理员撤回他人消息；群聊语音可保存；
+ 表情包模板从软件源一键导入，选中即用本人头像合成动图；支持点歌、文字转语音、
+ 59 款 iPhone / iPad / iPod 机型模拟；在线音源可按官方分类筛选；QQ 空间去广告；
+ 素材与语音包独立存放，QQ 升级不丢。
+ .
+ 1.68：双人模板的头像顺序在第 1 位 / 第 2 位之间切换，表情包面板和指令清单底部都能切；
+ 修「生成并发送」没反馈与失败弹键盘；特效「扫描」换成「颠倒」；
+ 指令清单预览图默认用 1057384407 的头像。
+Name: QQ彩虹糖
+Author: Hao
+Icon: https://hao934934.github.io/icons/qqrainbowcandy.png
+SileoDepiction: https://hao934934.github.io/depictions/local.qqallinone.control_9.3.78-1.68.json
 
 Package: com.huami.dyyy
 Architecture: iphoneos-arm64
