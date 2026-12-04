@@ -1067,7 +1067,30 @@ Description: QQ 增强：防撤回、语音保存、点歌、文字转语音、�
 Name: QQ彩虹糖
 Author: Hao
 Icon: https://hao934934.github.io/icons/qqrainbowcandy.png
-SileoDepiction: https://hao934934.github.io/depictions/local.qqallinone.control_9.3.78-1.70.json
+
+Package: local.qqallinone.control
+Architecture: iphoneos-arm64
+Version: 9.3.78-1.71
+Maintainer: Hao
+Filename: debs/local.qqallinone.control_9.3.78-1.71_iphoneos-arm64.deb
+Size: 1779468
+MD5sum: 29b95d13952eed0d00ca464a4cbdcfa4
+SHA1: 435a6c22034feeb0994b808457d0f8a6c0f009fd
+SHA256: f4c0267c03f7c13c50e68b56daea4122e4ecde6d12f4f21deda62e4119443c26
+SHA512: 0f971b7584ec470f84d77c812bd10beeca758086f4d4d7f8d7ff8c776bfb63388d4061a8bb9306a0e647f90d3cdf7f222178fc7c94547591aa73352712436773
+Section: 备份
+Description: QQ 增强：防撤回、语音保存、点歌、文字转语音、机型模拟、空间去广告
+ 面向 QQ 9.3.78 的增强插件。防撤回覆盖群主与管理员撤回他人消息；群聊语音可保存；
+ 表情包模板从软件源一键导入，选中即用本人头像合成动图；支持点歌、文字转语音、
+ 59 款 iPhone / iPad / iPod 机型模拟；在线音源可按官方分类筛选；QQ 空间去广告；
+ 素材与语音包独立存放，QQ 升级不丢。
+ .
+ 1.71：新增 11 个表情模板（闪瞎、关注、采访、遛狗、？？、太极、撅猪、doro 踢、
+ 被窝导、v 你 50、炒你），打开表情面板点「导入模板」即可使用。
+Name: QQ彩虹糖
+Author: Hao
+Icon: https://hao934934.github.io/icons/qqrainbowcandy.png
+SileoDepiction: https://hao934934.github.io/depictions/local.qqallinone.control_9.3.78-1.71.json
 
 Package: com.huami.dyyy
 Architecture: iphoneos-arm64
