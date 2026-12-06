@@ -1191,11 +1191,11 @@ Architecture: iphoneos-arm64
 Version: 9.3.78-1.76
 Maintainer: Hao
 Filename: debs/local.qqallinone.control_9.3.78-1.76_iphoneos-arm64.deb
-Size: 1802928
-MD5sum: c22021bf2dd8e002b2b375d77cd00d61
-SHA1: 622f5a68937e063d09e9b8b3c176ee21f027acc6
-SHA256: 9d5af81b8e380787c018d6e31f2037998fa394f7bbc8d9966d5b8993657e90dd
-SHA512: 8546d3cd6745e0eadf53142baef1898408e524d09b1735a2ddc3a62a23cadedec0d7fc5c889a4f5fcebfe8fbddeb1202d637fdb94f5724eed4923652fb13e7e1
+Size: 1803022
+MD5sum: d522e315773bd6625df40fdec07369cc
+SHA1: ba65a68ad95c8525baf5062cebfab94de8ee36b9
+SHA256: 96cb5357f974c0fa02a1279a877026672b69a443f7b180f90dcb676cd74c5e48
+SHA512: 7f7c1e301883b81aeeb1a1d40a2252303eed1f157ff32d5d6f3facb5e601e8d1f13cac7f8c6052bae8da7159749ec03ec1df6f616c83d0c2308040530912ae72
 Section: 备份
 Description: QQ 增强：防撤回、语音保存、点歌、文字转语音、机型模拟、空间去广告
  面向 QQ 9.3.78 的增强插件。防撤回覆盖群主与管理员撤回他人消息；群聊语音可保存；
@@ -1206,6 +1206,8 @@ Description: QQ 增强：防撤回、语音保存、点歌、文字转语音、�
  防撤回改用二进制函数指针拦截：在撤回回调入口替换函数指针，消息不进撤回流程，
  QQ 也不会清理图片缓存；未命中或异常时自动回退原来的属性层方案，不影响原有保留能力。
  拦截后按 seq 补回「已撤回 · 本地保留」标记，重启 QQ 后仍然保留。
+ .
+ 1.76：表情包指令按 @ 元素整段解析，@ 的群名片带空格也能正常出图，不再把昵称后半截当正文。
 Name: QQ彩虹糖
 Author: Hao
 Icon: https://hao934934.github.io/icons/qqrainbowcandy.png
