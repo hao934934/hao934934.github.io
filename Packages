@@ -1213,6 +1213,33 @@ Author: Hao
 Icon: https://hao934934.github.io/icons/qqrainbowcandy.png
 SileoDepiction: https://hao934934.github.io/depictions/local.qqallinone.control_9.3.78-1.76.json
 
+Package: local.qqallinone.control
+Architecture: iphoneos-arm64
+Version: 9.3.78-1.77
+Maintainer: Hao
+Filename: debs/local.qqallinone.control_9.3.78-1.77_iphoneos-arm64.deb
+Size: 1807126
+MD5sum: 934bb8f813d2674af3bf23e938681eaf
+SHA1: b3a98c302009766b07f0d92d93edfb6558bfd4f1
+SHA256: dac4383fff2be141a1a8c1df84ae4119402c0376e3a45e5023eac84f63990974
+SHA512: 504bc0ad696f5ed4fc6f28a52b16c89a0605e5704ff091a6633cd466f928f1958b339599db355b47da01925207211bc829377a90110ed31d910eeebd8cd08a36
+Section: 备份
+Description: QQ 增强：防撤回、语音保存、点歌、文字转语音、机型模拟、空间去广告
+ 面向 QQ 9.3.78 的增强插件。防撤回覆盖群主与管理员撤回他人消息；群聊语音可保存；
+ 表情包模板从软件源一键导入，选中即用本人头像合成动图；支持点歌、文字转语音、
+ 59 款 iPhone / iPad / iPod 机型模拟；在线音源可按官方分类筛选；QQ 空间去广告；
+ 素材与语音包独立存放，QQ 升级不丢。
+ .
+ 防撤回改用二进制函数指针拦截：在撤回回调入口替换函数指针，消息不进撤回流程，
+ QQ 也不会清理图片缓存；未命中或异常时自动回退原来的属性层方案，不影响原有保留能力。
+ 拦截后按 seq 补回「已撤回 · 本地保留」标记，重启 QQ 后仍然保留。
+ .
+ 1.77：修掉「装了自签发文件修复之后字体、套壳模板、语音包、音频都导入不了」的问题——导入期间文件发送接管整体退场，回到系统原有选择器，点「打开」能正常收起；字体验证通过才加载，坏字体不进启动路径。
+Name: QQ彩虹糖
+Author: Hao
+Icon: https://hao934934.github.io/icons/qqrainbowcandy.png
+SileoDepiction: https://hao934934.github.io/depictions/local.qqallinone.control_9.3.78-1.77.json
+
 Package: com.huami.dyyy
 Architecture: iphoneos-arm64
 Version: 5.2.0
