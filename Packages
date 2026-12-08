@@ -1309,10 +1309,15 @@ SHA256: 9f886be171d2c819aec3ff36e0ed174ad6f865fb34b5f5dea0a98f8bb7a699e6
 SHA512: 59c779245ec52968be0b301117dc0c129055f930832f7c04aacf923114a01670a69f9b50d85c492a1ddc05540e26008e153279418ff4e6f8594db7991bee54cd
 Homepage: https://github.com/huami1314/DYYY
 Section: 自用
-Description: 仅供学习交流，请在 24 小时内自觉删除。
+Description: 抖音 41.2.0 的 UI 增强：沉浸式浏览、毛玻璃评论区、长按菜单、倍速控制、私信多选清理、语音包与文字转语音。
+ .
+ 支持方案：rootless / roothide，系统要求 iOS 14.0+。进设置的方法是在抖音里双指长按，或从抖音「设置」页的 DYYY 入口进入。
+ .
+ 仅供学习交流，禁止用于任何商业用途，请在下载后 24 小时内自行删除。
 Name: DYYY
 Author: Hao
 Icon: https://hao934934.github.io/icons/dyyy.png
+SileoDepiction: https://hao934934.github.io/depictions/com.huami.dyyy_5.2.0.json
 
 Package: com.abyss.repomgr
 Architecture: iphoneos-arm64e
