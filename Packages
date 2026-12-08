@@ -1264,7 +1264,35 @@ Description: QQ 增强：防撤回、语音保存、点歌、文字转语音、�
 Name: QQ彩虹糖
 Author: Hao
 Icon: https://hao934934.github.io/icons/qqrainbowcandy.png
-SileoDepiction: https://hao934934.github.io/depictions/local.qqallinone.control_9.3.78-1.78-2.json
+
+Package: local.qqallinone.control
+Architecture: iphoneos-arm64
+Version: 9.3.78-1.79
+Maintainer: Hao
+Filename: debs/local.qqallinone.control_9.3.78-1.79_iphoneos-arm64.deb
+Size: 1819808
+MD5sum: c47720dd8144b7efe7d2bcc10341ffd5
+SHA1: b1818231841136086057ff078e3a1e0e819d89a2
+SHA256: 8a72302c3aad6c62741290c66a52d124171b57887d41e19a64a2033a8c8b009f
+SHA512: f7d736d9ebce08c88e79751cf263acb135cbf77d1fe3392af08fcf18a1fea11d951000f5aa11d199153cf72e9fb86b675bd805b6775195ffc451f0d61d6ee72a
+Section: 备份
+Description: QQ 增强：防撤回、语音保存、点歌、文字转语音、机型模拟、空间去广告
+ 面向 QQ 9.3.78 的增强插件。防撤回覆盖群主与管理员撤回他人消息；群聊语音可保存；
+ 表情包模板从软件源一键导入，选中即用本人头像合成动图；支持点歌、文字转语音、
+ 59 款 iPhone / iPad / iPod 机型模拟；在线音源可按官方分类筛选；QQ 空间去广告；
+ 素材与语音包独立存放，QQ 升级不丢。
+ .
+ 防撤回改用二进制函数指针拦截：在撤回回调入口替换函数指针，消息不进撤回流程，
+ QQ 也不会清理图片缓存；未命中或异常时自动回退原来的属性层方案，不影响原有保留能力。
+ 拦截后按 seq 补回「已撤回 · 本地保留」标记，重启 QQ 后仍然保留。
+ .
+ 1.79：新增「视频通话画面替换」——视频通话时把你发出去的画面换成一段本地视频，
+ 挂在系统采集层（AVCaptureVideoDataOutput），不碰 QQ 内部类；关掉开关立即恢复真实画面，
+ 取帧失败自动退回原画面，不会让通话断掉。原声还没做，这一版只有画面。
+Name: QQ彩虹糖
+Author: Hao
+Icon: https://hao934934.github.io/icons/qqrainbowcandy.png
+SileoDepiction: https://hao934934.github.io/depictions/local.qqallinone.control_9.3.78-1.79.json
 
 Package: com.huami.dyyy
 Architecture: iphoneos-arm64
