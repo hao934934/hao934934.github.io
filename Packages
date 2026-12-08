@@ -1294,6 +1294,26 @@ Author: Hao
 Icon: https://hao934934.github.io/icons/qqrainbowcandy.png
 SileoDepiction: https://hao934934.github.io/depictions/local.qqallinone.control_9.3.78-1.79.json
 
+Package: com.huami.dyyy
+Architecture: iphoneos-arm64
+Version: 5.2.0
+Priority: optional
+Maintainer: Hao
+Installed-Size: 4200
+Depends: firmware (>= 14.0), mobilesubstrate
+Filename: debs/com.huami.dyyy_5.2.0_iphoneos-arm64.deb
+Size: 972746
+MD5sum: 869341ee247cdae5a6773fa80b3b2f78
+SHA1: af6d70705743cafa887d2f50ca1fe87578dad598
+SHA256: 9f886be171d2c819aec3ff36e0ed174ad6f865fb34b5f5dea0a98f8bb7a699e6
+SHA512: 59c779245ec52968be0b301117dc0c129055f930832f7c04aacf923114a01670a69f9b50d85c492a1ddc05540e26008e153279418ff4e6f8594db7991bee54cd
+Homepage: https://github.com/huami1314/DYYY
+Section: 自用
+Description: 仅供学习交流，请在 24 小时内自觉删除。
+Name: DYYY
+Author: Hao
+Icon: https://hao934934.github.io/icons/dyyy.png
+
 Package: com.abyss.repomgr
 Architecture: iphoneos-arm64e
 Version: 1.4.4
