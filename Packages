@@ -1240,6 +1240,34 @@ Icon: https://hao934934.github.io/icons/qqrainbowcandy.png
 
 Package: local.qqallinone.control
 Architecture: iphoneos-arm64
+Version: 9.3.78-1.78-2
+Maintainer: Hao
+Filename: debs/local.qqallinone.control_9.3.78-1.78-2_iphoneos-arm64.deb
+Size: 1807250
+MD5sum: 102ce555347d514ccb7b6563c5fb5955
+SHA1: ddfbca4386fe30e54c8c0b33fd024bb3137a8afb
+SHA256: 7b978dbf202242583ec821b27750c4ff4956d3f890aa3a81888238386c6bf3bc
+SHA512: 7819c0b3092dca38c96acd6ef9f174208520e4f19c0c6f81299a0127249caea8e83708c1a00f42543875b35960204b0921ec2cb14787bdd7b6be9c1ac4686295
+Section: 备份
+Description: QQ 增强：防撤回、语音保存、点歌、文字转语音、机型模拟、空间去广告
+ 面向 QQ 9.3.78 的增强插件。防撤回覆盖群主与管理员撤回他人消息；群聊语音可保存；
+ 表情包模板从软件源一键导入，选中即用本人头像合成动图；支持点歌、文字转语音、
+ 59 款 iPhone / iPad / iPod 机型模拟；在线音源可按官方分类筛选；QQ 空间去广告；
+ 素材与语音包独立存放，QQ 升级不丢。
+ .
+ 防撤回改用二进制函数指针拦截：在撤回回调入口替换函数指针，消息不进撤回流程，
+ QQ 也不会清理图片缓存；未命中或异常时自动回退原来的属性层方案，不影响原有保留能力。
+ 拦截后按 seq 补回「已撤回 · 本地保留」标记，重启 QQ 后仍然保留。
+ .
+ 1.78-2：收紧表情包指令的清单触发词——只保留「模板」「模版」两个， 去掉「菜单 / 表情 / 帮助 / 指令 / 表情包 / meme」，正常聊天不会再把带 / 的这几个词吞掉；
+ 单字指令（/拍、#锤）和模板名直发（摸头）全部不变。
+Name: QQ彩虹糖
+Author: Hao
+Icon: https://hao934934.github.io/icons/qqrainbowcandy.png
+SileoDepiction: https://hao934934.github.io/depictions/local.qqallinone.control_9.3.78-1.78-2.json
+
+Package: local.qqallinone.control
+Architecture: iphoneos-arm64
 Version: 9.3.78-1.78
 Maintainer: Hao
 Filename: debs/local.qqallinone.control_9.3.78-1.78_iphoneos-arm64.deb
@@ -1263,7 +1291,6 @@ Description: QQ 增强：防撤回、语音保存、点歌、文字转语音、�
 Name: QQ彩虹糖
 Author: Hao
 Icon: https://hao934934.github.io/icons/qqrainbowcandy.png
-SileoDepiction: https://hao934934.github.io/depictions/local.qqallinone.control_9.3.78-1.78.json
 
 Package: com.huami.dyyy
 Architecture: iphoneos-arm64
