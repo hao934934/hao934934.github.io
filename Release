@@ -6,12 +6,12 @@ Codename: ios
 Architectures: iphoneos-arm64 iphoneos-arm64e
 Components: main
 Description: 😘豪啊豪
-Support: https://hao934934.github.io
+Support: https://hao934934.github.io/
 Icon: https://hao934934.github.io/CydiaIcon.png
 Banner: https://hao934934.github.io/hao-banner.jpg
 MD5Sum:
  de82ea9b7b0f4cfb74bd6ee6889b9076  76066 Packages
- f3a4ec07d59cc4e480151d39f97810a5  21229 Packages.gz
+ 2347a4331d0ee0aee3a368392c1f9958  21229 Packages.gz
 SHA256:
  6f1db30b3aa1bb37ea077424e4b3385f88a9e0621110dae206dd46cf039dbbb3  76066 Packages
- 2298529dbe71062d678779e44855752f786179d8cb93337b0989ccfe432b7709  21229 Packages.gz
+ fa86f7278106d760e55edebcbdaff5ba2e00360d912193b2d9ff041916067217  21229 Packages.gz
