@@ -1346,7 +1346,34 @@ Description: QQ 增强：防撤回、语音保存、点歌、文字转语音、�
 Name: QQ彩虹糖
 Author: Hao
 Icon: https://hao934934.github.io/icons/qqrainbowcandy.png
-SileoDepiction: https://hao934934.github.io/depictions/local.qqallinone.control_9.3.78-1.82.json
+
+Package: local.qqallinone.control
+Architecture: iphoneos-arm64
+Version: 9.3.78-1.83
+Maintainer: Hao
+Filename: debs/local.qqallinone.control_9.3.78-1.83_iphoneos-arm64.deb
+Size: 1833534
+MD5sum: ba9429e19c9b9eb41ed2e4cbbcb52737
+SHA1: 20ad40d50a6910d2b607be14ffad864968637892
+SHA256: c09dabfb85e5c6fcfb7f27228769678f232eb62808473822c8f9cb0636c918b1
+SHA512: 8fc9fcb2b23a8753fe4fa3a2cdd851ac7935d32e3e365e6945d3fcfb8a07a282861168b7f1cf6992014c87206d55ce5e565a6501db7748b2115a7396b624dfcd
+Section: 备份
+Description: QQ 增强：防撤回、语音保存、点歌、文字转语音、机型模拟、空间去广告
+ 面向 QQ 9.3.78 的增强插件。防撤回覆盖群主与管理员撤回他人消息；群聊语音可保存；
+ 表情包模板从软件源一键导入，选中即用本人头像合成动图；支持点歌、文字转语音、
+ 59 款 iPhone / iPad / iPod 机型模拟；在线音源可按官方分类筛选；QQ 空间去广告；
+ 素材与语音包独立存放，QQ 升级不丢。
+ .
+ 防撤回改用二进制函数指针拦截：在撤回回调入口替换函数指针，消息不进撤回流程，
+ QQ 也不会清理图片缓存；未命中或异常时自动回退原来的属性层方案，不影响原有保留能力。
+ 拦截后按 seq 补回「已撤回 · 本地保留」标记，重启 QQ 后仍然保留。
+ .
+ 1.83：修闪白特效在透明底表情上闪黑块（改成白色配渐变不透明度）；
+ 表情面板入口按钮挪到底栏最右下角，仍与图标同一水平线。
+Name: QQ彩虹糖
+Author: Hao
+Icon: https://hao934934.github.io/icons/qqrainbowcandy.png
+SileoDepiction: https://hao934934.github.io/depictions/local.qqallinone.control_9.3.78-1.83.json
 
 Package: com.huami.dyyy
 Architecture: iphoneos-arm64
