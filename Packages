@@ -1431,11 +1431,11 @@ Architecture: iphoneos-arm64
 Version: 9.3.78-1.86
 Maintainer: Hao
 Filename: debs/local.qqallinone.control_9.3.78-1.86_iphoneos-arm64.deb
-Size: 1835030
-MD5sum: 89183cc23c814f9bfd77b974d5386005
-SHA1: 5060505430563e14a91ff012ea2ccd84cb6259fc
-SHA256: 59d35317847459c5d8dceba3c3a14a8c86277d29321b0436647049102acf9338
-SHA512: aeabef2783c264f254f1491da986654212360645ebf76449fa88d8f05abdd1597080fe9c3d33801edd3d57f2c33a047f46c1c21eef3486993efd2744fd8b34d7
+Size: 1835394
+MD5sum: 4cbada6f53c6058de78f9513fabffb0a
+SHA1: 3cea16faa5d0133d5a775e8bc42cc1e5bb718b72
+SHA256: 9fe65d88b5d3299e44ad3e03ef36ad3c0644920d661a622e541a215a8e1d0e67
+SHA512: a13e2f39609b7b272ed19f50483a82b3381e770bd1a2ed94aa16ece5a997686d3ac4ae242f1cda7c8c0063b9a1fbfef93c593b4a2ffd5b0881c143e07ce25489
 Section: 备份
 Description: QQ 增强：防撤回、语音保存、点歌、文字转语音、机型模拟、空间去广告
  面向 QQ 9.3.78 的增强插件。防撤回覆盖群主与管理员撤回他人消息；群聊语音可保存；
