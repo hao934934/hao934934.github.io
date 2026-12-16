@@ -36,6 +36,7 @@ Section: 备份
 Description: Stheno 十一项工具 V38 ARC 插入前多窗收纳与 mini 弹性展开版，最低 iOS 16.1。
 Name: Stheno
 Author: Crassna
+SileoDepiction: https://hao934934.github.io/depictions/com.nx.stheno_0.1.12-3_backgroundreuse1_memoryopt1_sevenarc.20261216.38.json
 
 Package: com.hao.qqipadmoodlogin
 Architecture: iphoneos-arm64
