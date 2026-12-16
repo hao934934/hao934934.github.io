@@ -18,27 +18,6 @@ Name: 支付宝身份验证兼容
 
 Package: com.nx.stheno
 Architecture: iphoneos-arm64e
-Version: 0.1.12-3~backgroundreuse1+memoryopt1+sevenarc.20261214.29
-Maintainer: Crassna
-Installed-Size: 6846
-Provides: com.h.sthenokb (= 1.1.2-59), com.nx.stheno.fix (= 0.1.12-3~defaultscache1)
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: dev.theos.orion (>= 1.0.0), mobilesubstrate, firmware (>= 16.1), firmware (<= 17.3.1)
-Conflicts: com.h.sthenokb, com.nx.stheno.fix
-Replaces: com.h.sthenokb, com.nx.stheno.fix
-Filename: debs/Stheno-RootHide增加vpn与按钮颜色-arm64e.deb
-Size: 627344
-MD5sum: dd65140e46085e36292d0e0041816672
-SHA1: 048bd9225bac256a71734b911a7b3db3df7bff6f
-SHA256: 629f2a899c41ce44217f21bb35bc7ad0bb1bc892c8d140d0f4ce516cc63b236d
-SHA512: eb0e274d17318e6d9a91f50b256ce63a960576dc53bb46597a51aaea1d8572461de4cedd939505c8d0ae85a178657ced20f6970df77fc0f956a83c6d2c400c3d
-Section: 备份
-Description: Stheno 十一项工具 V29 Arc 展开防闪测试版，最低 iOS 16.1。
-Name: Stheno
-Author: Crassna
-
-Package: com.nx.stheno
-Architecture: iphoneos-arm64e
 Version: 0.1.12-3~backgroundreuse1+memoryopt1+sevenarc.20261216.38
 Maintainer: Crassna
 Installed-Size: 6992
