@@ -37,6 +37,27 @@ Description: Stheno 十一项工具 V29 Arc 展开防闪测试版，最低 iOS 1
 Name: Stheno
 Author: Crassna
 
+Package: com.nx.stheno
+Architecture: iphoneos-arm64e
+Version: 0.1.12-3~backgroundreuse1+memoryopt1+sevenarc.20261216.38
+Maintainer: Crassna
+Installed-Size: 6992
+Provides: com.h.sthenokb (= 1.1.2-59), com.nx.stheno.fix (= 0.1.12-3~defaultscache1)
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: dev.theos.orion (>= 1.0.0), mobilesubstrate, firmware (>= 16.1), firmware (<= 17.3.1)
+Conflicts: com.h.sthenokb, com.nx.stheno.fix
+Replaces: com.h.sthenokb, com.nx.stheno.fix
+Filename: debs/Stheno-iOS16-17-RootHide-arm64e.deb
+Size: 648084
+MD5sum: ac9e9149c1c764d1cc78a29ef9dbbed4
+SHA1: 72d10b47206da5dd93383d60e73cb099185bec54
+SHA256: 1faeaae90d980dabcc285276f99eae7790da5b9d8e0cecc97b23d5a6d16fa0ae
+SHA512: d8348e3df2dd062329c41f9e925d10d10c856d288c1c1f505ab7a7092cb60ef07c633e67b686a2d65e4d6faf723717dacdf8e9729c52103b76a272ecfe54d32e
+Section: 备份
+Description: Stheno 十一项工具 V38 ARC 插入前多窗收纳与 mini 弹性展开版，最低 iOS 16.1。
+Name: Stheno
+Author: Crassna
+
 Package: com.hao.qqipadmoodlogin
 Architecture: iphoneos-arm64
 Version: 1.0.0
