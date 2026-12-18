@@ -29,5 +29,9 @@
     "name": "",
     "desc": "仅备份未测试",
     "keyType": "package"
+  },
+  "com.hao.squidextender.sebackup_1.0.0-1_iphoneos-arm64.deb": {
+    "name": "se配置",
+    "desc": "仅个人自用"
   }
 }
