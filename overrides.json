@@ -37,5 +37,9 @@
   "com.hao.squidextender.sebackup_1.0.0-2_iphoneos-arm64.deb": {
     "name": "SE配置",
     "desc": "仅个人备份使用"
+  },
+  "com.hao.squidgesturepro.sebackup_1.0.0-1_iphoneos-arm64.deb": {
+    "name": "SQE配置",
+    "desc": "仅个人备份使用"
   }
 }
