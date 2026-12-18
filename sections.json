@@ -12,7 +12,8 @@
       "name": "自用",
       "orig": "自制",
       "pkgs": [
-        "com.huami.dyyy"
+        "com.huami.dyyy",
+        "com.hao.shadowrocketfix"
       ]
     }
   ],
