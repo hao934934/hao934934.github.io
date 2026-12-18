@@ -86,6 +86,22 @@ Description: 仅个人备份使用
 Name: SE配置
 Author: Hao
 
+Package: com.hao.squidgesturepro.sebackup
+Architecture: iphoneos-arm64
+Version: 1.0.0-1
+Maintainer: Hao
+Installed-Size: 104
+Filename: debs/com.hao.squidgesturepro.sebackup_1.0.0-1_iphoneos-arm64.deb
+Size: 5132
+MD5sum: 9dd2c93fd68862a8f270d76654bc7439
+SHA1: 5d39c50fb986bcf2273d4b9bde5936f0fe87749e
+SHA256: 24c1a1dd86307ec7ef67a2169b32eff2110d2d7ee7d2599902314c2e74f75056
+SHA512: b677a07d0eb9c6534002b2b7d9c5e1849fb539081727b6d5f0ad1cced84f066a4090ec5ba6d340d2a6701b383e950e81ffaae1478e70f5a0c59adc32295d1ff5
+Section: 备份
+Description: 仅个人备份使用
+Name: SQE配置
+Author: Hao
+
 Package: com.llld.xc
 Architecture: iphoneos-arm64
 Version: 1.1
