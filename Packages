@@ -54,6 +54,22 @@ Description: 让 QQ 以为当前设备是 iPad，
 Name: QQ iPad 模式登录
 Author: Hao
 
+Package: com.hao.shadowrocketfix
+Architecture: iphoneos-arm64
+Version: 1.0
+Maintainer: Hao
+Depends: mobilesubstrate
+Filename: debs/com.hao.shadowrocketfix_1.0_iphoneos-arm64.deb
+Size: 8152
+MD5sum: ca11e8e2bd431abca6a309379e2371d7
+SHA1: 9288638922461364c2e48dea189790a3bb14cf32
+SHA256: 61a1770a23ca4552888e8aef6c6e553682147e42a76f3b33b308c5cffc705ad0
+SHA512: 9594e40ecd4c789464f0a977cd8630546411e8160973d50d743e7840181320c406b2251762063a81673e1d031f5c7274378adfcf9f8f3d87078a0afbc6899774
+Section: 备份
+Description: 仅备份未测试
+Name: Shadowrocket Fix
+Author: Hao
+
 Package: com.llld.xc
 Architecture: iphoneos-arm64
 Version: 1.1
@@ -1560,6 +1576,22 @@ Name: QQ彩虹糖
 Author: Hao
 Icon: https://hao934934.github.io/icons/qqrainbowcandy.png
 SileoDepiction: https://hao934934.github.io/depictions/local.qqallinone.control_9.3.78-1.90.json
+
+Package: com.hao.shadowrocketfix
+Architecture: iphoneos-arm64
+Version: 1.0
+Maintainer: Hao
+Depends: mobilesubstrate
+Filename: debs/com.hao.shadowrocketfix_1.0_iphoneos-arm64.deb
+Size: 8152
+MD5sum: ca11e8e2bd431abca6a309379e2371d7
+SHA1: 9288638922461364c2e48dea189790a3bb14cf32
+SHA256: 61a1770a23ca4552888e8aef6c6e553682147e42a76f3b33b308c5cffc705ad0
+SHA512: 9594e40ecd4c789464f0a977cd8630546411e8160973d50d743e7840181320c406b2251762063a81673e1d031f5c7274378adfcf9f8f3d87078a0afbc6899774
+Section: 自用
+Description: 仅备份未测试
+Name: Shadowrocket Fix
+Author: Hao
 
 Package: com.huami.dyyy
 Architecture: iphoneos-arm64

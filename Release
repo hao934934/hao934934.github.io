@@ -10,8 +10,8 @@ Support: https://hao934934.github.io/
 Icon: https://hao934934.github.io/CydiaIcon.png
 Banner: https://hao934934.github.io/hao-banner.jpg
 MD5Sum:
- a180830d0896ec1e9cc6db8ceb2cca96  86603 Packages
- 44e123b71bffec9f02db16fb4138e993  22787 Packages.gz
+ ca95dfe1f2ef3617d6e363f40e6c6660  87745 Packages
+ 13a7f137b1626e7149696f2ba7bffedd  23259 Packages.gz
 SHA256:
- 1da02b6cd822e41ce155c50b67a3655d782f9ffd28c3e3fca6b8bd574002a126  86603 Packages
- be83e401e5d54e04310bc087facc8d8758c8ec5272521c04c033a620362effba  22787 Packages.gz
+ 757e673bfceb25d2646d59957eea01d156acccc34e71b6d86442e1b683ffc2d0  87745 Packages
+ b8882f933899ec42e2b95981811cc6750795fc68d1741f7e268ccc142a0b106d  23259 Packages.gz
