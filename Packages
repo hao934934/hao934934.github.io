@@ -70,6 +70,22 @@ Description: 仅备份未测试
 Name: Shadowrocket Fix
 Author: Hao
 
+Package: com.hao.squidextender.sebackup
+Architecture: iphoneos-arm64
+Version: 1.0.0-1
+Maintainer: Hao
+Installed-Size: 156
+Filename: debs/com.hao.squidextender.sebackup_1.0.0-1_iphoneos-arm64.deb
+Size: 24696
+MD5sum: 0ee8aecef3096bd6acc74f21f69d4cca
+SHA1: a43a0c9260123b3c7b4289bb30b23e41b5dc0ae9
+SHA256: 3f90ffc9ca1f52293fef6d3317545b68e713e7ad41c625edf1c490e97eb96576
+SHA512: 9ba54bc9f60e08fe26b581807a42c8b0b656039b81f4493111ded5e6708506167e1e744ce0f163714196018480edaa9d29d590ec41c9458b114b998a431244f4
+Section: 备份
+Description: 仅个人自用
+Name: se配置
+Author: Hao
+
 Package: com.llld.xc
 Architecture: iphoneos-arm64
 Version: 1.1
