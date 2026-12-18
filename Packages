@@ -1729,3 +1729,31 @@ Description: 一键建源 3.00 配置持久化修复版
  用户名和 PAT 保存到应用数据，保留版本折叠、更新日志、分类和横幅修复。
  安装路径：/var/jb/Applications/一键建源.app
 Name: 一键建源
+
+Package: ws.hbang.newterm3
+Architecture: iphoneos-arm64e
+Version: 3.0~beta1-1042+debug+imefix9
+Priority: optional
+Maintainer: HASHBANG Productions <support@hbang.ws>
+Installed-Size: 32164
+Depends: firmware (>= 14.0), zsh | bash | fish, coreutils, ncurses, system-cmds
+Recommends: gettext-localizations, iterm2-shell-integration, zsh-autosuggestions, zsh-syntax-highlighting
+Conflicts: ws.hbang.newterm, ws.hbang.newterm2
+Replaces: ws.hbang.newterm, ws.hbang.newterm2
+Filename: debs/ws.hbang.newterm3_3.0_beta1-1042_debug_imefix9_iphoneos-arm64e.deb
+Size: 6326988
+MD5sum: 870a6e7bb56c6ea979b67c668decf41c
+SHA1: 960d62d95ef069a80dcea9c38b404ad4e510073e
+SHA256: 239ab3c481b386ba8de3b302a86e7b40c6dcbba5b644565939b9a4641aa817d2
+SHA512: 04b3ad7f8a3f62ce9183b59514c0bc0634787c33fedfbce6f25d41c25765f65c4fa58ba50f3f3d4ad70e514289a59176104ce94372078991a5f04bdbbaa30222
+Section: 其它
+Description: Powerful terminal app for iOS
+ 修复第三方输入法（搜狗/百度/微信/Rime 等）在 NewTerm 内卡死的问题；
+ imefix9 为清理版：在 imefix8 基础上移除全部日志与诊断探针，只保留修复逻辑
+ （代理输入框、远程键盘安全区、布局去重、隐藏 HUD HostingView）。
+Tag: compatible_min::ios14.0
+Name: NewTerm 3 Beta
+Author: HASHBANG Productions <support@hbang.ws>
+Icon: https://img.chariz.cloud/icon/newterm-beta/icon@3x.png
+Depiction: https://chariz.com/get/newterm-beta
+Support: https://hashbang.productions/support/
