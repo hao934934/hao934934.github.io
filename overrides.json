@@ -41,5 +41,9 @@
   "com.hao.squidgesturepro.sebackup_1.0.0-1_iphoneos-arm64.deb": {
     "name": "SQE配置",
     "desc": "仅个人备份使用"
+  },
+  "com.axs.island-folder-liquid_0.1.0_standalone-rh37_iphoneos-arm64e.deb": {
+    "name": "灵动岛与文件夹液态",
+    "desc": ""
   }
 }
