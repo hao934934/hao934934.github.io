@@ -38,6 +38,23 @@ Name: Stheno
 Author: Crassna
 SileoDepiction: https://hao934934.github.io/depictions/com.nx.stheno_0.1.12-3_backgroundreuse1_memoryopt1_sevenarc.20261216.38.json
 
+Package: com.axs.island-folder-liquid
+Architecture: iphoneos-arm64e
+Version: 0.1.0+standalone-rh37
+Maintainer: minis
+Installed-Size: 388
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader (>= 2.2.3)
+Filename: debs/com.axs.island-folder-liquid_0.1.0_standalone-rh37_iphoneos-arm64e.deb
+Size: 107048
+MD5sum: 3fcbd6badd3aefe30a5b5bf3f5fe3380
+SHA1: e04069361d78ea453afae22bf9f7de89ac9f4954
+SHA256: af5abadae5c0fc78c90a1e1b34414c32cd76bfdd64e97fd54444122a5a8dd903
+SHA512: 3fa497cc509648a26f667ccb722ac68ef9508c5be220623c4261b3ddf58883b0af780650b699c2672b5e688eeafd4a3f1f3863c6d7a24bf3a555433b7d67f715
+Section: 备份
+Description: Standalone Liquid Glass for Dynamic Island and folder icon/background.
+Name: 灵动岛与文件夹液态
+Author: minis
+
 Package: com.hao.qqipadmoodlogin
 Architecture: iphoneos-arm64
 Version: 1.0.0
