@@ -77,6 +77,23 @@ Description: Standalone Liquid Glass for Dynamic Island and folder icon/backgrou
 Name: 灵动岛与文件夹液态
 Author: minis
 
+Package: com.conolo.fakeversion
+Architecture: iphoneos-arm64
+Version: 1.1.0
+Maintainer: conolo
+Installed-Size: 236
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/com.conolo.fakeversion_1.1.0_iphoneos-arm64.deb
+Size: 27024
+MD5sum: 7d58aa5168510446fe31f7b190919476
+SHA1: 580d9df06fae893617041b04f45cc72304fb153f
+SHA256: bf7a3779572ba1411059b982cfbb7c5764a73a030d5f1dc1146e3e0880f35846
+SHA512: 550bfc31995f3549a44665aca3635680dca774e36c59322b6c0298cbf7d0dceca065f1230b7dda5cbac68309edcd4c7a1102c567c2814ad41844446157375bb5
+Section: 备份
+Description: 签名前白名单协议版本适配 (41.7.0) 与自动屏蔽检测更新，默认开启且无设置界面
+Name: FakeVersion
+Author: conolo
+
 Package: com.hao.qqipadmoodlogin
 Architecture: iphoneos-arm64
 Version: 1.0.0
