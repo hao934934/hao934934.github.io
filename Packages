@@ -16,6 +16,28 @@ Description: 支付宝刷脸设备兼容与热更新冻结层（12.12.16）
 Author: Local Workspace
 Name: 支付宝身份验证兼容
 
+Package: com.xiangketang.akduafix
+Architecture: iphoneos-arm64e
+Version: 0.1.0
+Maintainer: xiangketang
+Installed-Size: 360
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/AkdUAFix_0.1.0_roothide-arm64e.deb
+Size: 4060
+MD5sum: 20d2a6f00006adad9c0a6aee7f23f035
+SHA1: a354083e08cc4e6f01ca263e503a7f30e0876d37
+SHA256: 37179f7c794476f7e857760794c895921c7a2c9e98702fa3c6e3199ad66764e8
+SHA512: cc1fb964cb5aec90e92f348d5a92cc570e08dd5a2f9631d6f16b456403df99fd1b8ef07249a1ae366d0f5e1b0d79a2d1e168fcdf1a553d6d2ffdcc8b803cdbea
+Section: 备份
+Description: 修复「设置 / App Store 登录时报 连接 App Store ID 服务器时出错」。
+  原因：iOS 17.2 的 akd 默认 User-Agent 为 akd/1.0 CFNetwork/1490.0.4 Darwin/23.2.0，Apple 的 gsa.apple.com（登录/认证端点）会对这条 UA 直接断开连接。实测同一请求换一个 UA 即恢复正常，问题不在账号、网络或越狱环境。
+  做法：只注入 akd 一个进程，只旁听 NSMutableURLRequest 的 setValue:forHTTPHeaderField:；当请求发往 gsa.apple.com 且不是在设置 User-Agent 时，顺手补一条较新格式的 akd UA。其他 host、其他进程一律不碰，不改系统文件，无轮询、无定时器、无文件读写。
+  效果：设置里的「媒体与购买项目」以及 App Store 账号登录恢复正常，可正常下载、更新 App。
+  适用范围：iOS 17.0 ~ 17.3（CFNetwork 1490.x / Darwin 23.x 的 akd）。
+  一键停摆：在 /var/mobile/Library/Preferences/ 放一个空文件 com.xiangketang.akduafix.off，重启 akd（或注销用户空间）即完全不生效，不必卸载。
+Name: 应用商店登录修复
+Author: xiangketang
+
 Package: com.nx.stheno
 Architecture: iphoneos-arm64e
 Version: 0.1.12-3~backgroundreuse1+memoryopt1+sevenarc.20261216.38
