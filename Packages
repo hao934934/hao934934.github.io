@@ -1,268 +1,3 @@
-Package: com.local.alipay.identity-compat
-Architecture: iphoneos-arm64
-Version: 0.1.9
-Priority: optional
-Maintainer: Local Workspace
-Installed-Size: 268
-Depends: mobilesubstrate
-Filename: debs/.0.1.9.deb
-Size: 30192
-MD5sum: 007041d85d584d4df160df0f95d2aec0
-SHA1: 64c8b7da017a50d996aeed80b702da62037f1ef3
-SHA256: 4390dcf0b8f38f8f89ba44b0e0b051fdb3e034ee93184767f7bf6a5177f4df31
-SHA512: 1aef9ee28b0efa24296e6ed81bdb50c91ba392d5fbdc3d948633c4e8a0193529d84d61b661d1ecd2c9c82ab3094f07256e34cb9d2d4f50654774f1b167778d80
-Section: 备份
-Description: 支付宝刷脸设备兼容与热更新冻结层（12.12.16）
-Author: Local Workspace
-Name: 支付宝身份验证兼容
-
-Package: com.xiangketang.akduafix
-Architecture: iphoneos-arm64e
-Version: 0.1.0
-Maintainer: xiangketang
-Installed-Size: 360
-Depends: mobilesubstrate, firmware (>= 15.0)
-Filename: debs/AkdUAFix_0.1.0_roothide-arm64e.deb
-Size: 4060
-MD5sum: 20d2a6f00006adad9c0a6aee7f23f035
-SHA1: a354083e08cc4e6f01ca263e503a7f30e0876d37
-SHA256: 37179f7c794476f7e857760794c895921c7a2c9e98702fa3c6e3199ad66764e8
-SHA512: cc1fb964cb5aec90e92f348d5a92cc570e08dd5a2f9631d6f16b456403df99fd1b8ef07249a1ae366d0f5e1b0d79a2d1e168fcdf1a553d6d2ffdcc8b803cdbea
-Section: 备份
-Description: 修复「设置 / App Store 登录时报 连接 App Store ID 服务器时出错」。
-  原因：iOS 17.2 的 akd 默认 User-Agent 为 akd/1.0 CFNetwork/1490.0.4 Darwin/23.2.0，Apple 的 gsa.apple.com（登录/认证端点）会对这条 UA 直接断开连接。实测同一请求换一个 UA 即恢复正常，问题不在账号、网络或越狱环境。
-  做法：只注入 akd 一个进程，只旁听 NSMutableURLRequest 的 setValue:forHTTPHeaderField:；当请求发往 gsa.apple.com 且不是在设置 User-Agent 时，顺手补一条较新格式的 akd UA。其他 host、其他进程一律不碰，不改系统文件，无轮询、无定时器、无文件读写。
-  效果：设置里的「媒体与购买项目」以及 App Store 账号登录恢复正常，可正常下载、更新 App。
-  适用范围：iOS 17.0 ~ 17.3（CFNetwork 1490.x / Darwin 23.x 的 akd）。
-  一键停摆：在 /var/mobile/Library/Preferences/ 放一个空文件 com.xiangketang.akduafix.off，重启 akd（或注销用户空间）即完全不生效，不必卸载。
-Name: 应用商店登录修复
-Author: xiangketang
-
-Package: com.nx.stheno
-Architecture: iphoneos-arm64e
-Version: 0.1.12-3~backgroundreuse1+memoryopt1+sevenarc.20261216.38
-Maintainer: Crassna
-Installed-Size: 6992
-Provides: com.h.sthenokb (= 1.1.2-59), com.nx.stheno.fix (= 0.1.12-3~defaultscache1)
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: dev.theos.orion (>= 1.0.0), mobilesubstrate, firmware (>= 16.1), firmware (<= 17.3.1)
-Conflicts: com.h.sthenokb, com.nx.stheno.fix
-Replaces: com.h.sthenokb, com.nx.stheno.fix
-Filename: debs/Stheno-iOS16-17-RootHide-arm64e.deb
-Size: 648084
-MD5sum: ac9e9149c1c764d1cc78a29ef9dbbed4
-SHA1: 72d10b47206da5dd93383d60e73cb099185bec54
-SHA256: 1faeaae90d980dabcc285276f99eae7790da5b9d8e0cecc97b23d5a6d16fa0ae
-SHA512: d8348e3df2dd062329c41f9e925d10d10c856d288c1c1f505ab7a7092cb60ef07c633e67b686a2d65e4d6faf723717dacdf8e9729c52103b76a272ecfe54d32e
-Section: 备份
-Description: Stheno 十一项工具 V38 ARC 插入前多窗收纳与 mini 弹性展开版，最低 iOS 16.1。
-Name: Stheno
-Author: Crassna
-SileoDepiction: https://hao934934.github.io/depictions/com.nx.stheno_0.1.12-3_backgroundreuse1_memoryopt1_sevenarc.20261216.38.json
-
-Package: com.axs.island-folder-liquid
-Architecture: iphoneos-arm64e
-Version: 0.1.0+standalone-rh37
-Maintainer: minis
-Installed-Size: 388
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader (>= 2.2.3)
-Filename: debs/com.axs.island-folder-liquid_0.1.0_standalone-rh37_iphoneos-arm64e.deb
-Size: 107048
-MD5sum: 3fcbd6badd3aefe30a5b5bf3f5fe3380
-SHA1: e04069361d78ea453afae22bf9f7de89ac9f4954
-SHA256: af5abadae5c0fc78c90a1e1b34414c32cd76bfdd64e97fd54444122a5a8dd903
-SHA512: 3fa497cc509648a26f667ccb722ac68ef9508c5be220623c4261b3ddf58883b0af780650b699c2672b5e688eeafd4a3f1f3863c6d7a24bf3a555433b7d67f715
-Section: 备份
-Description: Standalone Liquid Glass for Dynamic Island and folder icon/background.
-Name: 灵动岛与文件夹液态
-Author: minis
-
-Package: com.conolo.fakeversion
-Architecture: iphoneos-arm64
-Version: 1.1.0
-Maintainer: conolo
-Installed-Size: 236
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: debs/com.conolo.fakeversion_1.1.0_iphoneos-arm64.deb
-Size: 27024
-MD5sum: 7d58aa5168510446fe31f7b190919476
-SHA1: 580d9df06fae893617041b04f45cc72304fb153f
-SHA256: bf7a3779572ba1411059b982cfbb7c5764a73a030d5f1dc1146e3e0880f35846
-SHA512: 550bfc31995f3549a44665aca3635680dca774e36c59322b6c0298cbf7d0dceca065f1230b7dda5cbac68309edcd4c7a1102c567c2814ad41844446157375bb5
-Section: 备份
-Description: 签名前白名单协议版本适配 (41.7.0) 与自动屏蔽检测更新，默认开启且无设置界面
-Name: FakeVersion
-Author: conolo
-
-Package: com.hao.qqipadmoodlogin
-Architecture: iphoneos-arm64
-Version: 1.0.0
-Maintainer: Hao
-Depends: firmware (>= 13.0)
-Filename: debs/com.hao.qqipadmoodlogin_1.0.0_iphoneos-arm64.deb
-Size: 4848
-MD5sum: 828ca3084579f6b08aac026168577235
-SHA1: ab9ff9d20f7b9d550bb9280bc30614d378b44a17
-SHA256: 935f28434ffbb12d353376537462bb065ab949d83e8e8ff4fcd2526e80c0b6ef
-SHA512: 06f5386fceace9df726565aec6f8fc98a2516477763175085975fdc0a2b4ec7e18ee6332e2682f3c736e5804e4937d5f6a2b281765b901ed55e5515b19b9b494
-Section: 备份
-Description: 让 QQ 以为当前设备是 iPad，
-Name: QQ iPad 模式登录
-Author: Hao
-
-Package: com.hao.shadowrocketfix
-Architecture: iphoneos-arm64
-Version: 1.0
-Maintainer: Hao
-Depends: mobilesubstrate
-Filename: debs/com.hao.shadowrocketfix_1.0_iphoneos-arm64.deb
-Size: 8152
-MD5sum: ca11e8e2bd431abca6a309379e2371d7
-SHA1: 9288638922461364c2e48dea189790a3bb14cf32
-SHA256: 61a1770a23ca4552888e8aef6c6e553682147e42a76f3b33b308c5cffc705ad0
-SHA512: 9594e40ecd4c789464f0a977cd8630546411e8160973d50d743e7840181320c406b2251762063a81673e1d031f5c7274378adfcf9f8f3d87078a0afbc6899774
-Section: 备份
-Description: 仅备份未测试
-Name: Shadowrocket Fix
-Author: Hao
-
-Package: com.hao.squidextender.sebackup
-Architecture: iphoneos-arm64
-Version: 1.0.0-2
-Maintainer: Hao
-Installed-Size: 288
-Filename: debs/com.hao.squidextender.sebackup_1.0.0-2_iphoneos-arm64.deb
-Size: 24944
-MD5sum: 817e959569a6be4f79b4970f07c02b38
-SHA1: 7ff5f82247f4e0f0bd5d92b9da35ab90670d6a7c
-SHA256: a789b2d99060eb20d967f87d3a143622d70e2e2a3f1040cbb62cfa4d75d6ef60
-SHA512: c3e851b8f96ba1ebc556472bd072f39ce40914ce195d7b23dd22e46e3cf5e04f1dc8d20f0ef3aee90f7f9f4d0ed8e84782cbcdc6dbb420ccbcaf0471fb0f977e
-Section: 备份
-Description: 仅个人备份使用
-Name: SE配置
-Author: Hao
-
-Package: com.hao.squidgesturepro.sebackup
-Architecture: iphoneos-arm64
-Version: 1.0.0-1
-Maintainer: Hao
-Installed-Size: 104
-Filename: debs/com.hao.squidgesturepro.sebackup_1.0.0-1_iphoneos-arm64.deb
-Size: 5132
-MD5sum: 9dd2c93fd68862a8f270d76654bc7439
-SHA1: 5d39c50fb986bcf2273d4b9bde5936f0fe87749e
-SHA256: 24c1a1dd86307ec7ef67a2169b32eff2110d2d7ee7d2599902314c2e74f75056
-SHA512: b677a07d0eb9c6534002b2b7d9c5e1849fb539081727b6d5f0ad1cced84f066a4090ec5ba6d340d2a6701b383e950e81ffaae1478e70f5a0c59adc32295d1ff5
-Section: 备份
-Description: 仅个人备份使用
-Name: SQE配置
-Author: Hao
-
-Package: com.llld.xc
-Architecture: iphoneos-arm64
-Version: 1.1
-Maintainer: 来了老弟
-Installed-Size: 452
-Depends: mobilesubstrate
-Filename: debs/com.llld.xc_1.1_iphoneos-arm64.deb
-Size: 76056
-MD5sum: f2546431656b3dadf86173f006622f21
-SHA1: 82016a6cc9bbd88c3b6d5face3374a848189faf0
-SHA256: c99f7dbc4bd72cf14f3c27a4801547d3f868b6189f5d89d6df5d24a356eb5a45
-SHA512: df7de9b9c412148b331e9889955b05d98aed1fcdd7443e3f326ca6305d681fba6c64c96dab0c10a3d2d37e92ac530bb37c41f81b805b68697184e42462231966
-Section: 备份
-Description: 相册增强：照片角标（分辨率/文件大小/拍摄日期/文件名）、自建视频与图片管理页（排序、多选、原生删除）、相簿统计。
-Name: 相册增强
-Author: 来了老弟
-
-Package: com.ming.qqgroupscan
-Architecture: iphoneos-arm64
-Version: 1.0.0-1+debug
-Maintainer: ming
-Installed-Size: 268
-Depends: mobilesubstrate
-Filename: debs/com.ming.qqgroupscan_1.0.0-1_debug_iphoneos-arm64.deb
-Size: 36742
-MD5sum: 807946897247a53548509f5746294e31
-SHA1: 50d32817069c8744f22686a09d55014a7052db25
-SHA256: 07697f1fedc7de83b69d5e40fa822b4caf3e75f85b998bcb971fde0c2c895fd9
-SHA512: 45490fe0ecd8ae8a0d73eb493f9d9050664f0c028ceabebd572ee21f7885107c6615165f9b708b243380bdc620ba521098c518c54d21232f753f34710e1c42d8
-Section: 备份
-Description: QQ 多群签到增量模块：扫描群组列表（只读扫描，多选添加）
-Name: QQGroupScan
-Author: ming
-
-Package: com.minis.qqmultigroupsign
-Architecture: iphoneos-arm64
-Version: 1.1.0
-Maintainer: minis
-Depends: firmware (>= 15.0)
-Filename: debs/com.minis.qqmultigroupsign_1.1.0_iphoneos-arm64.deb
-Size: 43126
-MD5sum: 725cffd05ee0ce7efb03465fc8052b7a
-SHA1: 9d7180ffe677f98e78fb430bceed2c9710a69d7b
-SHA256: 347ce33b1513f2a342606fca51a50431f961b6e6d224b77353aa1edaae2e1154
-SHA512: d2324f75cc9d5d9200193d55194e44002e1bc02c707ba86df1010378e1c52ca42b79efd1d505eb79adaf43c0b736c9115ea3cf79c111bd213a55150cbbf60f76
-Section: 备份
-Description: 每天定点在后台静默完成多个 QQ 群的签到打卡，无需打开聊天窗口。内置抓包探针。
-Name: QQ 多群自动静默打卡
-Author: minis
-
-Package: com.minis.qqmultigroupsign
-Architecture: iphoneos-arm64
-Version: 1.2.0
-Maintainer: Hao
-Depends: firmware (>= 15.0)
-Filename: debs/com.minis.qqmultigroupsign_1.2.0_iphoneos-arm64.deb
-Size: 46010
-MD5sum: 732c11f8e154020d7422b4f3bd340478
-SHA1: a7abf76831d48e4305863a9f4df526061d4b71da
-SHA256: fcab8e7c9257fbc3c6c50ceebb2f639b801b2fccc8c334755afc84503fe7b6ee
-SHA512: 68cb016d479d6f52964458fe432b847f152e2cca5d709c894e4b39366ec0c2b155b405b7948084d7c2a4331c72d5469a850e7b9186e0d41971a510cea30b8245
-Section: 备份
-Description: 每天定点在后台静默完成多个 QQ 群的签到打卡，无需打开聊天窗口。
-Name: QQ 多群自动静默打卡
-Author: Hao
-
-Package: com.wacljcr.qqmixtxtimg
-Architecture: iphoneos-arm64
-Version: 1.2
-Maintainer: wacljcr
-Installed-Size: 428
-Depends: firmware (>= 14.0), mobilesubstrate | ellekit, preferenceloader
-Filename: debs/com.wacljcr.qqmixtxtimg_1.2_iphoneos-arm64.deb
-Size: 54238
-MD5sum: c2277ed9b5999fc8892e84c801ad30f7
-SHA1: da7fab6d30eacff4aa7afaf1bf4cfed67012a490
-SHA256: 61f6cff17f9619c28630e72c6ea2aa49547aba471eda9a5cb07000ad5bf0fe42
-SHA512: 48690c7b142621e2953497cd82499df20607b016b0da61f93b2e8276de326566ff51de5f56bb68e7120a715b92bec0aa60ee91b196a65525eb23d98aafd004da
-Section: 备份
-Description: 让移动端 QQ 像电脑端一样把「图片 + 文字」合并成一条消息发送。
- 在聊天发送流程里，把已选图片与输入框文字合并进同一条消息（text element + image element），
- 不再需要先把图发完再补文字。支持 iOS 14+ rootless 越狱（Dopamine / Relaxin / RootHide）。
- 设置入口：设置 → QQ图文同发。
-Name: QQ图文同发
-Author: wacljcr
-SileoDepiction: https://wacljcr.github.io/mumu/depictions/com.wacljcr.qqmixtxtimg.json
-Depiction: https://wacljcr.github.io/mumu/depictions/com.wacljcr.qqmixtxtimg.html
-
-Package: com.yuyi.mdd
-Architecture: iphoneos-arm64
-Version: 0.0.2
-Maintainer: yuyi <1>
-Installed-Size: 72
-Depends: mobilesubstrate
-Filename: debs/com.yuyi.mdd_0.0.2_iphoneos-arm64.deb
-Size: 2442
-MD5sum: b322e213a47797ca32f3dc020a8d93bb
-SHA1: ff14fa012197662d28e11b89b651f6724151d3e0
-SHA256: f3fa5fb13d88bf921be21665ee952d4572ba92dfb6955e43a029b61191cb930e
-SHA512: ca6ac3dbe3650237ca5a6514a3251d7589d138865a190a33db2faa38650f6f4ba107a5a6e3bb02d80aa00b85b48d19076d6a06f33ba6f00d1981fd4f4d1abd07
-Section: 备份
-Description: 埋堆堆5.2.41去开屏广告
-Name: 埋堆堆 去开屏
-Author: 余忆
-
 Package: local.qqallinone.control
 Architecture: iphoneos-arm64
 Version: 9.3.75-1.21.2
@@ -1956,6 +1691,40 @@ SileoDepiction: https://hao934934.github.io/depictions/local.qqallinone.control_
 
 Package: local.qqallinone.control
 Architecture: iphoneos-arm64
+Version: 9.3.78-2.0.2
+Maintainer: Hao
+Filename: debs/local.qqallinone.control_9.3.78-2.0.2_iphoneos-arm64.deb
+Size: 2132832
+MD5sum: 8483f8ea74d53fb3c35d1a366e0e349a
+SHA1: 54b00f8cd5dec7813a65608a463d2b2497c6e5aa
+SHA256: d552af35f964245915d7d1aa27716be183691d7afc2098df3939a7b9876368b5
+SHA512: f3d6ef6aebedc91eed382fbffef6b31c28ac395a23c2344e2657fdf890599fde5d189246501879c23b7fe0e14114adbbc329e272650e1db5730729605d06c215
+Section: 备份
+Description: QQ 增强：防撤回、语音保存、点歌、文字转语音、机型模拟、空间去广告
+ 面向 QQ 9.3.78 的增强插件。防撤回覆盖群主与管理员撤回他人消息；群聊语音可保存；
+ 表情包模板从软件源一键导入，选中即用本人头像合成动图；支持点歌、文字转语音、
+ 59 款 iPhone / iPad / iPod 机型模拟；在线音源可按官方分类筛选；QQ 空间去广告；
+ 素材与语音包独立存放，QQ 升级不丢。
+ .
+ 防撤回改用二进制函数指针拦截：在撤回回调入口替换函数指针，消息不进撤回流程，
+ QQ 也不会清理图片缓存；未命中或异常时自动回退原来的属性层方案，不影响原有保留能力。
+ 拦截后按 seq 补回「已撤回 · 本地保留」标记，重启 QQ 后仍然保留。
+ .
+ 2.0.2：键盘工具栏改版：新增「光标」「清空」「撤销」按钮；剪贴板面板支持文字/图片历史与收藏、搜索；新增区域与全屏截图；工具栏按钮可自定义排序/禁用，可调高度、文字大小、间距与背景颜色，并带实时预览。
+ 1.99：文字转语音 Fish 音色新增 wclite 反代理（语音设置里开启，Token 填网关 Token）；部分 Fish 音色上游不可用，换音色即可。
+ 1.98：QQ 打卡（含晚安卡/收集卡/心事罐）；晚安卡 20 点后自动补打，待补打本地记录，重启后仍会补打并通知；每日任务页新增刷新结果。
+ 1.96：新增每日任务（会员福利签到 / 会员成长值 / QQ 日签卡），结果汇总成一条消息发到自己的聊天。
+ 设置 → 聊天功能 → 每日任务 可开关，默认关闭；支持「定时执行」按设定时间自动运行。
+ 修复切换账号后资料卡仍显示上个账号 QQ 号/昵称/头像，打开设置页自动按当前账号刷新。
+ 1.95：修复自签注入闪退；插件设置入口移到 QQ 设置 → 功能 分组第一行（仅根设置页）。
+ 已知问题：自签分享扩展需单独注入；半屏界面暂不支持加密发送。
+Name: QQ彩虹糖
+Author: Hao
+Icon: https://hao934934.github.io/icons/qqrainbowcandy.png
+SileoDepiction: https://hao934934.github.io/depictions/local.qqallinone.control_9.3.78-2.0.2.json
+
+Package: local.qqallinone.control
+Architecture: iphoneos-arm64
 Version: 9.3.78-2.0
 Maintainer: Hao
 Filename: debs/local.qqallinone.control_9.3.78-2.0_iphoneos-arm64.deb
@@ -2003,6 +1772,22 @@ Description: 仅备份未测试
 Name: Shadowrocket Fix
 Author: Hao
 
+Package: com.hao.shadowrocketfix
+Architecture: iphoneos-arm64
+Version: 1.0
+Maintainer: Hao
+Depends: mobilesubstrate
+Filename: debs/com.hao.shadowrocketfix_1.0_iphoneos-arm64.deb
+Size: 8152
+MD5sum: ca11e8e2bd431abca6a309379e2371d7
+SHA1: 9288638922461364c2e48dea189790a3bb14cf32
+SHA256: 61a1770a23ca4552888e8aef6c6e553682147e42a76f3b33b308c5cffc705ad0
+SHA512: 9594e40ecd4c789464f0a977cd8630546411e8160973d50d743e7840181320c406b2251762063a81673e1d031f5c7274378adfcf9f8f3d87078a0afbc6899774
+Section: 自用
+Description: 仅备份未测试
+Name: Shadowrocket Fix
+Author: Hao
+
 Package: com.huami.dyyy
 Architecture: iphoneos-arm64
 Version: 5.2.1
@@ -2022,6 +1807,255 @@ Description: 仅供学习交流，请在 24 小时内自觉删除。
 Name: DYYY
 Author: Hao
 Icon: https://hao934934.github.io/icons/dyyy.png
+
+Package: com.local.alipay.identity-compat
+Architecture: iphoneos-arm64
+Version: 0.1.9
+Priority: optional
+Maintainer: Local Workspace
+Installed-Size: 268
+Depends: mobilesubstrate
+Filename: debs/.0.1.9.deb
+Size: 30192
+MD5sum: 007041d85d584d4df160df0f95d2aec0
+SHA1: 64c8b7da017a50d996aeed80b702da62037f1ef3
+SHA256: 4390dcf0b8f38f8f89ba44b0e0b051fdb3e034ee93184767f7bf6a5177f4df31
+SHA512: 1aef9ee28b0efa24296e6ed81bdb50c91ba392d5fbdc3d948633c4e8a0193529d84d61b661d1ecd2c9c82ab3094f07256e34cb9d2d4f50654774f1b167778d80
+Section: 其它
+Description: 支付宝刷脸设备兼容与热更新冻结层（12.12.16）
+Author: Local Workspace
+Name: 支付宝身份验证兼容
+
+Package: com.xiangketang.akduafix
+Architecture: iphoneos-arm64e
+Version: 0.1.0
+Maintainer: xiangketang
+Installed-Size: 360
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/AkdUAFix_0.1.0_roothide-arm64e.deb
+Size: 4060
+MD5sum: 20d2a6f00006adad9c0a6aee7f23f035
+SHA1: a354083e08cc4e6f01ca263e503a7f30e0876d37
+SHA256: 37179f7c794476f7e857760794c895921c7a2c9e98702fa3c6e3199ad66764e8
+SHA512: cc1fb964cb5aec90e92f348d5a92cc570e08dd5a2f9631d6f16b456403df99fd1b8ef07249a1ae366d0f5e1b0d79a2d1e168fcdf1a553d6d2ffdcc8b803cdbea
+Section: 其它
+Description: 修复「设置 / App Store 登录时报 连接 App Store ID 服务器时出错」。
+  原因：iOS 17.2 的 akd 默认 User-Agent 为 akd/1.0 CFNetwork/1490.0.4 Darwin/23.2.0，Apple 的 gsa.apple.com（登录/认证端点）会对这条 UA 直接断开连接。实测同一请求换一个 UA 即恢复正常，问题不在账号、网络或越狱环境。
+  做法：只注入 akd 一个进程，只旁听 NSMutableURLRequest 的 setValue:forHTTPHeaderField:；当请求发往 gsa.apple.com 且不是在设置 User-Agent 时，顺手补一条较新格式的 akd UA。其他 host、其他进程一律不碰，不改系统文件，无轮询、无定时器、无文件读写。
+  效果：设置里的「媒体与购买项目」以及 App Store 账号登录恢复正常，可正常下载、更新 App。
+  适用范围：iOS 17.0 ~ 17.3（CFNetwork 1490.x / Darwin 23.x 的 akd）。
+  一键停摆：在 /var/mobile/Library/Preferences/ 放一个空文件 com.xiangketang.akduafix.off，重启 akd（或注销用户空间）即完全不生效，不必卸载。
+Name: 应用商店登录修复
+Author: xiangketang
+
+Package: com.nx.stheno
+Architecture: iphoneos-arm64e
+Version: 0.1.12-3~backgroundreuse1+memoryopt1+sevenarc.20261216.38
+Maintainer: Crassna
+Installed-Size: 6992
+Provides: com.h.sthenokb (= 1.1.2-59), com.nx.stheno.fix (= 0.1.12-3~defaultscache1)
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: dev.theos.orion (>= 1.0.0), mobilesubstrate, firmware (>= 16.1), firmware (<= 17.3.1)
+Conflicts: com.h.sthenokb, com.nx.stheno.fix
+Replaces: com.h.sthenokb, com.nx.stheno.fix
+Filename: debs/Stheno-iOS16-17-RootHide-arm64e.deb
+Size: 648084
+MD5sum: ac9e9149c1c764d1cc78a29ef9dbbed4
+SHA1: 72d10b47206da5dd93383d60e73cb099185bec54
+SHA256: 1faeaae90d980dabcc285276f99eae7790da5b9d8e0cecc97b23d5a6d16fa0ae
+SHA512: d8348e3df2dd062329c41f9e925d10d10c856d288c1c1f505ab7a7092cb60ef07c633e67b686a2d65e4d6faf723717dacdf8e9729c52103b76a272ecfe54d32e
+Section: 其它
+Description: Stheno 十一项工具 V38 ARC 插入前多窗收纳与 mini 弹性展开版，最低 iOS 16.1。
+Name: Stheno
+Author: Crassna
+SileoDepiction: https://hao934934.github.io/depictions/com.nx.stheno_0.1.12-3_backgroundreuse1_memoryopt1_sevenarc.20261216.38.json
+
+Package: com.axs.island-folder-liquid
+Architecture: iphoneos-arm64e
+Version: 0.1.0+standalone-rh37
+Maintainer: minis
+Installed-Size: 388
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader (>= 2.2.3)
+Filename: debs/com.axs.island-folder-liquid_0.1.0_standalone-rh37_iphoneos-arm64e.deb
+Size: 107048
+MD5sum: 3fcbd6badd3aefe30a5b5bf3f5fe3380
+SHA1: e04069361d78ea453afae22bf9f7de89ac9f4954
+SHA256: af5abadae5c0fc78c90a1e1b34414c32cd76bfdd64e97fd54444122a5a8dd903
+SHA512: 3fa497cc509648a26f667ccb722ac68ef9508c5be220623c4261b3ddf58883b0af780650b699c2672b5e688eeafd4a3f1f3863c6d7a24bf3a555433b7d67f715
+Section: 其它
+Description: Standalone Liquid Glass for Dynamic Island and folder icon/background.
+Name: 灵动岛与文件夹液态
+Author: minis
+
+Package: com.conolo.fakeversion
+Architecture: iphoneos-arm64
+Version: 1.1.0
+Maintainer: conolo
+Installed-Size: 236
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/com.conolo.fakeversion_1.1.0_iphoneos-arm64.deb
+Size: 27024
+MD5sum: 7d58aa5168510446fe31f7b190919476
+SHA1: 580d9df06fae893617041b04f45cc72304fb153f
+SHA256: bf7a3779572ba1411059b982cfbb7c5764a73a030d5f1dc1146e3e0880f35846
+SHA512: 550bfc31995f3549a44665aca3635680dca774e36c59322b6c0298cbf7d0dceca065f1230b7dda5cbac68309edcd4c7a1102c567c2814ad41844446157375bb5
+Section: 其它
+Description: 签名前白名单协议版本适配 (41.7.0) 与自动屏蔽检测更新，默认开启且无设置界面
+Name: FakeVersion
+Author: conolo
+
+Package: com.hao.qqipadmoodlogin
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Maintainer: Hao
+Depends: firmware (>= 13.0)
+Filename: debs/com.hao.qqipadmoodlogin_1.0.0_iphoneos-arm64.deb
+Size: 4848
+MD5sum: 828ca3084579f6b08aac026168577235
+SHA1: ab9ff9d20f7b9d550bb9280bc30614d378b44a17
+SHA256: 935f28434ffbb12d353376537462bb065ab949d83e8e8ff4fcd2526e80c0b6ef
+SHA512: 06f5386fceace9df726565aec6f8fc98a2516477763175085975fdc0a2b4ec7e18ee6332e2682f3c736e5804e4937d5f6a2b281765b901ed55e5515b19b9b494
+Section: 其它
+Description: 让 QQ 以为当前设备是 iPad，
+Name: QQ iPad 模式登录
+Author: Hao
+
+Package: com.hao.squidextender.sebackup
+Architecture: iphoneos-arm64
+Version: 1.0.0-2
+Maintainer: Hao
+Installed-Size: 288
+Filename: debs/com.hao.squidextender.sebackup_1.0.0-2_iphoneos-arm64.deb
+Size: 24944
+MD5sum: 817e959569a6be4f79b4970f07c02b38
+SHA1: 7ff5f82247f4e0f0bd5d92b9da35ab90670d6a7c
+SHA256: a789b2d99060eb20d967f87d3a143622d70e2e2a3f1040cbb62cfa4d75d6ef60
+SHA512: c3e851b8f96ba1ebc556472bd072f39ce40914ce195d7b23dd22e46e3cf5e04f1dc8d20f0ef3aee90f7f9f4d0ed8e84782cbcdc6dbb420ccbcaf0471fb0f977e
+Section: 其它
+Description: 仅个人备份使用
+Name: SE配置
+Author: Hao
+
+Package: com.hao.squidgesturepro.sebackup
+Architecture: iphoneos-arm64
+Version: 1.0.0-1
+Maintainer: Hao
+Installed-Size: 104
+Filename: debs/com.hao.squidgesturepro.sebackup_1.0.0-1_iphoneos-arm64.deb
+Size: 5132
+MD5sum: 9dd2c93fd68862a8f270d76654bc7439
+SHA1: 5d39c50fb986bcf2273d4b9bde5936f0fe87749e
+SHA256: 24c1a1dd86307ec7ef67a2169b32eff2110d2d7ee7d2599902314c2e74f75056
+SHA512: b677a07d0eb9c6534002b2b7d9c5e1849fb539081727b6d5f0ad1cced84f066a4090ec5ba6d340d2a6701b383e950e81ffaae1478e70f5a0c59adc32295d1ff5
+Section: 其它
+Description: 仅个人备份使用
+Name: SQE配置
+Author: Hao
+
+Package: com.llld.xc
+Architecture: iphoneos-arm64
+Version: 1.1
+Maintainer: 来了老弟
+Installed-Size: 452
+Depends: mobilesubstrate
+Filename: debs/com.llld.xc_1.1_iphoneos-arm64.deb
+Size: 76056
+MD5sum: f2546431656b3dadf86173f006622f21
+SHA1: 82016a6cc9bbd88c3b6d5face3374a848189faf0
+SHA256: c99f7dbc4bd72cf14f3c27a4801547d3f868b6189f5d89d6df5d24a356eb5a45
+SHA512: df7de9b9c412148b331e9889955b05d98aed1fcdd7443e3f326ca6305d681fba6c64c96dab0c10a3d2d37e92ac530bb37c41f81b805b68697184e42462231966
+Section: 其它
+Description: 相册增强：照片角标（分辨率/文件大小/拍摄日期/文件名）、自建视频与图片管理页（排序、多选、原生删除）、相簿统计。
+Name: 相册增强
+Author: 来了老弟
+
+Package: com.ming.qqgroupscan
+Architecture: iphoneos-arm64
+Version: 1.0.0-1+debug
+Maintainer: ming
+Installed-Size: 268
+Depends: mobilesubstrate
+Filename: debs/com.ming.qqgroupscan_1.0.0-1_debug_iphoneos-arm64.deb
+Size: 36742
+MD5sum: 807946897247a53548509f5746294e31
+SHA1: 50d32817069c8744f22686a09d55014a7052db25
+SHA256: 07697f1fedc7de83b69d5e40fa822b4caf3e75f85b998bcb971fde0c2c895fd9
+SHA512: 45490fe0ecd8ae8a0d73eb493f9d9050664f0c028ceabebd572ee21f7885107c6615165f9b708b243380bdc620ba521098c518c54d21232f753f34710e1c42d8
+Section: 其它
+Description: QQ 多群签到增量模块：扫描群组列表（只读扫描，多选添加）
+Name: QQGroupScan
+Author: ming
+
+Package: com.minis.qqmultigroupsign
+Architecture: iphoneos-arm64
+Version: 1.1.0
+Maintainer: minis
+Depends: firmware (>= 15.0)
+Filename: debs/com.minis.qqmultigroupsign_1.1.0_iphoneos-arm64.deb
+Size: 43126
+MD5sum: 725cffd05ee0ce7efb03465fc8052b7a
+SHA1: 9d7180ffe677f98e78fb430bceed2c9710a69d7b
+SHA256: 347ce33b1513f2a342606fca51a50431f961b6e6d224b77353aa1edaae2e1154
+SHA512: d2324f75cc9d5d9200193d55194e44002e1bc02c707ba86df1010378e1c52ca42b79efd1d505eb79adaf43c0b736c9115ea3cf79c111bd213a55150cbbf60f76
+Section: 其它
+Description: 每天定点在后台静默完成多个 QQ 群的签到打卡，无需打开聊天窗口。内置抓包探针。
+Name: QQ 多群自动静默打卡
+Author: minis
+
+Package: com.minis.qqmultigroupsign
+Architecture: iphoneos-arm64
+Version: 1.2.0
+Maintainer: Hao
+Depends: firmware (>= 15.0)
+Filename: debs/com.minis.qqmultigroupsign_1.2.0_iphoneos-arm64.deb
+Size: 46010
+MD5sum: 732c11f8e154020d7422b4f3bd340478
+SHA1: a7abf76831d48e4305863a9f4df526061d4b71da
+SHA256: fcab8e7c9257fbc3c6c50ceebb2f639b801b2fccc8c334755afc84503fe7b6ee
+SHA512: 68cb016d479d6f52964458fe432b847f152e2cca5d709c894e4b39366ec0c2b155b405b7948084d7c2a4331c72d5469a850e7b9186e0d41971a510cea30b8245
+Section: 其它
+Description: 每天定点在后台静默完成多个 QQ 群的签到打卡，无需打开聊天窗口。
+Name: QQ 多群自动静默打卡
+Author: Hao
+
+Package: com.wacljcr.qqmixtxtimg
+Architecture: iphoneos-arm64
+Version: 1.2
+Maintainer: wacljcr
+Installed-Size: 428
+Depends: firmware (>= 14.0), mobilesubstrate | ellekit, preferenceloader
+Filename: debs/com.wacljcr.qqmixtxtimg_1.2_iphoneos-arm64.deb
+Size: 54238
+MD5sum: c2277ed9b5999fc8892e84c801ad30f7
+SHA1: da7fab6d30eacff4aa7afaf1bf4cfed67012a490
+SHA256: 61f6cff17f9619c28630e72c6ea2aa49547aba471eda9a5cb07000ad5bf0fe42
+SHA512: 48690c7b142621e2953497cd82499df20607b016b0da61f93b2e8276de326566ff51de5f56bb68e7120a715b92bec0aa60ee91b196a65525eb23d98aafd004da
+Section: 其它
+Description: 让移动端 QQ 像电脑端一样把「图片 + 文字」合并成一条消息发送。
+ 在聊天发送流程里，把已选图片与输入框文字合并进同一条消息（text element + image element），
+ 不再需要先把图发完再补文字。支持 iOS 14+ rootless 越狱（Dopamine / Relaxin / RootHide）。
+ 设置入口：设置 → QQ图文同发。
+Name: QQ图文同发
+Author: wacljcr
+SileoDepiction: https://wacljcr.github.io/mumu/depictions/com.wacljcr.qqmixtxtimg.json
+Depiction: https://wacljcr.github.io/mumu/depictions/com.wacljcr.qqmixtxtimg.html
+
+Package: com.yuyi.mdd
+Architecture: iphoneos-arm64
+Version: 0.0.2
+Maintainer: yuyi <1>
+Installed-Size: 72
+Depends: mobilesubstrate
+Filename: debs/com.yuyi.mdd_0.0.2_iphoneos-arm64.deb
+Size: 2442
+MD5sum: b322e213a47797ca32f3dc020a8d93bb
+SHA1: ff14fa012197662d28e11b89b651f6724151d3e0
+SHA256: f3fa5fb13d88bf921be21665ee952d4572ba92dfb6955e43a029b61191cb930e
+SHA512: ca6ac3dbe3650237ca5a6514a3251d7589d138865a190a33db2faa38650f6f4ba107a5a6e3bb02d80aa00b85b48d19076d6a06f33ba6f00d1981fd4f4d1abd07
+Section: 其它
+Description: 埋堆堆5.2.41去开屏广告
+Name: 埋堆堆 去开屏
+Author: 余忆
 
 Package: com.abyss.repomgr
 Architecture: iphoneos-arm64e
